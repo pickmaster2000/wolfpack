@@ -12,7 +12,7 @@ OUT = ROOT / "odds.json"
 KEY = os.getenv("ODDS_API_KEY", "").strip()
 if not KEY:
     print("ODDS_API_KEY GitHub Actions secret not configured; keeping existing snapshot.")
-    raise SystemExit(0)
+    raise SystemExit(1)
 
 params = urllib.parse.urlencode({
     "apiKey": KEY,
@@ -26,7 +26,7 @@ try:
         games = json.load(resp)
         remaining = resp.headers.get("x-requests-remaining")
 except (urllib.error.URLError, ValueError) as exc:
-    print("Odds request failed; keeping last good snapshot:", str(exc))
+    print("Odds request failed; keeping last good snapshot:", type(exc).__name__)
     raise SystemExit(1)
 if not isinstance(games, list):
     raise ValueError("Unexpected odds payload")
