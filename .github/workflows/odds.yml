@@ -1,7 +1,7 @@
 name: Wolfpack odds refresh
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '0 */4 * * *'
   workflow_dispatch:
 permissions:
   contents: write
