@@ -1,9 +1,9 @@
 {
   "model_version": "recent-scoring-v2",
-  "updated_utc": "2026-12-02T16:30:09.072658+00:00",
+  "updated_utc": "2026-12-02T22:08:06.807748+00:00",
   "trial_start": "2026-11-11",
   "trial_end": "2026-12-11",
-  "captured_games": 341,
+  "captured_games": 342,
   "spread": {
     "wins": 179,
     "losses": 140,
