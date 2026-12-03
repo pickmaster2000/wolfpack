@@ -341,3 +341,6 @@ event_id,tip_utc,captured_utc,home,away,projected_home,projected_away,home_sprea
 401920811,2026-12-03T02:15:00+00:00,2026-12-01T22:05:34.481605+00:00,Texas A&M Aggies,Stanford Cardinal,75.1,72.4,-11.5,153.5,DraftKings,recent-scoring-v2,-8.8,-6.0,away,under,75,72,W,W
 401921879,2026-12-03T03:30:00+00:00,2026-12-01T22:05:34.481605+00:00,USC Trojans,Washington Huskies,76.0,68.6,-12.5,152.5,DraftKings,recent-scoring-v2,-5.1,-7.9,away,under,77,72,W,W
 401916292,2026-12-03T23:00:00+00:00,2026-12-02T22:08:06.807748+00:00,Indiana Hoosiers,Western Illinois Leathernecks,83.8,57.3,-35.5,143.5,Draft Kings,recent-scoring-v2,-9.0,-2.4,away,under,,,,
+401913532,2026-12-05T00:00:00+00:00,2026-12-03T22:03:20.967649+00:00,Illinois Fighting Illini,UConn Huskies,78.7,71.4,-4.5,160.5,DraftKings,recent-scoring-v2,2.8,-10.4,home,under,,,,
+401909569,2026-12-05T00:00:00+00:00,2026-12-03T22:03:20.967649+00:00,Duke Blue Devils,Harvard Crimson,82.4,58.9,-32.5,140.5,DraftKings,recent-scoring-v2,-9.0,0.8,away,over,,,,
+401909801,2026-12-05T00:00:00+00:00,2026-12-03T22:03:20.967649+00:00,Seton Hall Pirates,Kansas State Wildcats,82.7,68.4,-10.5,146.5,DraftKings,recent-scoring-v2,3.8,4.6,home,over,,,,
