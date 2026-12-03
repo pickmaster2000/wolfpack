@@ -1,20 +1,20 @@
 {
   "model_version": "recent-scoring-v2",
-  "updated_utc": "2026-12-02T22:08:06.807748+00:00",
+  "updated_utc": "2026-12-03T16:36:37.547545+00:00",
   "trial_start": "2026-11-11",
   "trial_end": "2026-12-11",
   "captured_games": 342,
   "spread": {
-    "wins": 179,
-    "losses": 140,
+    "wins": 191,
+    "losses": 144,
     "pushes": 0,
-    "win_pct": 56.11
+    "win_pct": 57.01
   },
   "total": {
-    "wins": 169,
-    "losses": 152,
+    "wins": 178,
+    "losses": 159,
     "pushes": 0,
-    "win_pct": 52.65
+    "win_pct": 52.82
   },
   "errors": []
 }
