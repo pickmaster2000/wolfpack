@@ -795,6 +795,23 @@
     "total_line": 163.5,
     "total_pick": "under"
   },
+  "401909497": {
+    "away": "Nebraska Cornhuskers",
+    "captured_utc": "2026-12-04T15:23:02.448103+00:00",
+    "event_id": "401909497",
+    "home": "Creighton Bluejays",
+    "home_spread": 1.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 77.1,
+    "projected_home": 76.2,
+    "spread_edge": 0.6,
+    "spread_pick": "home",
+    "tip_utc": "2026-12-05T18:00:00+00:00",
+    "total_edge": -3.2,
+    "total_line": 156.5,
+    "total_pick": "under"
+  },
   "401909503": {
     "away": "DePaul Blue Demons",
     "captured_utc": "2026-11-13T14:59:54.853551+00:00",
@@ -1757,6 +1774,23 @@
     "total_line": 160.5,
     "total_pick": "under"
   },
+  "401909745": {
+    "away": "Arizona Wildcats",
+    "captured_utc": "2026-12-04T15:23:02.448103+00:00",
+    "event_id": "401909745",
+    "home": "St. John's Red Storm",
+    "home_spread": -2.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 76.2,
+    "projected_home": 77.2,
+    "spread_edge": -1.5,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-05T17:00:00+00:00",
+    "total_edge": -13.1,
+    "total_line": 166.5,
+    "total_pick": "under"
+  },
   "401909753": {
     "away": "Jackson State Tigers",
     "captured_utc": "2026-11-18T15:08:54.713736+00:00",
@@ -1882,6 +1916,23 @@
     "total_grade": "L",
     "total_line": 144.5,
     "total_pick": "under"
+  },
+  "401909777": {
+    "away": "Purdue Boilermakers",
+    "captured_utc": "2026-12-04T15:23:02.448103+00:00",
+    "event_id": "401909777",
+    "home": "Iowa State Cyclones",
+    "home_spread": -6.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 68.8,
+    "projected_home": 73.2,
+    "spread_edge": -2.1,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-06T01:00:00+00:00",
+    "total_edge": 0.5,
+    "total_line": 141.5,
+    "total_pick": "over"
   },
   "401909787": {
     "away": "UNLV Rebels",
@@ -2572,6 +2623,8 @@
     "away": "Western Illinois Leathernecks",
     "captured_utc": "2026-12-02T22:08:06.807748+00:00",
     "event_id": "401916292",
+    "final_away": 57,
+    "final_home": 88,
     "home": "Indiana Hoosiers",
     "home_spread": -35.5,
     "model_version": "recent-scoring-v2",
@@ -2579,9 +2632,11 @@
     "projected_away": 57.3,
     "projected_home": 83.8,
     "spread_edge": -9.0,
+    "spread_grade": "W",
     "spread_pick": "away",
     "tip_utc": "2026-12-03T23:00:00+00:00",
     "total_edge": -2.4,
+    "total_grade": "L",
     "total_line": 143.5,
     "total_pick": "under"
   },
@@ -3296,6 +3351,23 @@
     "total_edge": -8.4,
     "total_grade": "W",
     "total_line": 155.5,
+    "total_pick": "under"
+  },
+  "401918951": {
+    "away": "Louisville Cardinals",
+    "captured_utc": "2026-12-04T15:23:02.448103+00:00",
+    "event_id": "401918951",
+    "home": "Michigan Wolverines",
+    "home_spread": 3.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 77.9,
+    "projected_home": 75.3,
+    "spread_edge": 0.9,
+    "spread_pick": "home",
+    "tip_utc": "2026-12-05T17:00:00+00:00",
+    "total_edge": -11.3,
+    "total_line": 164.5,
     "total_pick": "under"
   },
   "401918958": {
@@ -6919,6 +6991,23 @@
     "total_grade": "L",
     "total_line": 147.5,
     "total_pick": "over"
+  },
+  "401926138": {
+    "away": "Gonzaga Bulldogs",
+    "captured_utc": "2026-12-04T15:23:02.448103+00:00",
+    "event_id": "401926138",
+    "home": "UCLA Bruins",
+    "home_spread": -1.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 73.6,
+    "projected_home": 76.8,
+    "spread_edge": 1.7,
+    "spread_pick": "home",
+    "tip_utc": "2026-12-06T04:30:00+00:00",
+    "total_edge": -2.1,
+    "total_line": 152.5,
+    "total_pick": "under"
   },
   "401926772": {
     "away": "Arkansas-Pine Bluff Golden Lions",
