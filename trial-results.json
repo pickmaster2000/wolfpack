@@ -523,6 +523,23 @@
     "total_line": 147.5,
     "total_pick": "under"
   },
+  "401906809": {
+    "away": "Arizona State Sun Devils",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401906809",
+    "home": "Oklahoma Sooners",
+    "home_spread": 2.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 71.8,
+    "projected_home": 73.0,
+    "spread_edge": 3.7,
+    "spread_pick": "home",
+    "tip_utc": "2026-12-05T17:00:00+00:00",
+    "total_edge": 2.3,
+    "total_line": 142.5,
+    "total_pick": "over"
+  },
   "401906850": {
     "away": "Tennessee State Tigers",
     "captured_utc": "2026-11-13T14:59:54.853551+00:00",
@@ -917,6 +934,23 @@
     "total_line": 137.5,
     "total_pick": "over"
   },
+  "401909508": {
+    "away": "SMU Mustangs",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401909508",
+    "home": "DePaul Blue Demons",
+    "home_spread": -7.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 71.2,
+    "projected_home": 78.5,
+    "spread_edge": -0.2,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-05T22:30:00+00:00",
+    "total_edge": 5.2,
+    "total_line": 144.5,
+    "total_pick": "over"
+  },
   "401909515": {
     "away": "Georgetown Hoyas",
     "captured_utc": "2026-11-13T14:59:54.853551+00:00",
@@ -1106,6 +1140,23 @@
     "total_line": 136.5,
     "total_pick": "over"
   },
+  "401909529": {
+    "away": "Wisconsin Badgers",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401909529",
+    "home": "Marquette Golden Eagles",
+    "home_spread": -6.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 71.8,
+    "projected_home": 72.3,
+    "spread_edge": -6.0,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-05T19:00:00+00:00",
+    "total_edge": 0.6,
+    "total_line": 143.5,
+    "total_pick": "over"
+  },
   "401909534": {
     "away": "Colorado Buffaloes",
     "captured_utc": "2026-11-14T14:53:15.246537+00:00",
@@ -1190,6 +1241,23 @@
     "total_line": 143.5,
     "total_pick": "over"
   },
+  "401909538": {
+    "away": "Providence Friars",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401909538",
+    "home": "Rhode Island Rams",
+    "home_spread": 5.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 71.3,
+    "projected_home": 74.8,
+    "spread_edge": 9.0,
+    "spread_pick": "home",
+    "tip_utc": "2026-12-05T17:00:00+00:00",
+    "total_edge": 3.6,
+    "total_line": 142.5,
+    "total_pick": "over"
+  },
   "401909544": {
     "away": "Cleveland State Vikings",
     "captured_utc": "2026-11-17T15:04:29.110306+00:00",
@@ -1253,6 +1321,23 @@
     "total_line": 159.5,
     "total_pick": "under"
   },
+  "401909547": {
+    "away": "Xavier Musketeers",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401909547",
+    "home": "Cincinnati Bearcats",
+    "home_spread": -3.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 71.6,
+    "projected_home": 75.6,
+    "spread_edge": 0.5,
+    "spread_pick": "home",
+    "tip_utc": "2026-12-06T01:00:00+00:00",
+    "total_edge": -5.3,
+    "total_line": 152.5,
+    "total_pick": "under"
+  },
   "401909554": {
     "away": "New Hampshire Wildcats",
     "captured_utc": "2026-11-15T14:54:14.742662+00:00",
@@ -1313,6 +1398,23 @@
     "tip_utc": "2026-11-22T22:00:00+00:00",
     "total_edge": 4.8,
     "total_grade": "W",
+    "total_line": 135.5,
+    "total_pick": "over"
+  },
+  "401909557": {
+    "away": "UMass Lowell River Hawks",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401909557",
+    "home": "Boston College Eagles",
+    "home_spread": -16.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 67.2,
+    "projected_home": 74.7,
+    "spread_edge": -9.0,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-06T00:00:00+00:00",
+    "total_edge": 6.4,
     "total_line": 135.5,
     "total_pick": "over"
   },
@@ -1404,6 +1506,8 @@
     "away": "Harvard Crimson",
     "captured_utc": "2026-12-03T22:03:20.967649+00:00",
     "event_id": "401909569",
+    "final_away": 46,
+    "final_home": 78,
     "home": "Duke Blue Devils",
     "home_spread": -32.5,
     "model_version": "recent-scoring-v2",
@@ -1411,9 +1515,11 @@
     "projected_away": 58.9,
     "projected_home": 82.4,
     "spread_edge": -9.0,
+    "spread_grade": "W",
     "spread_pick": "away",
     "tip_utc": "2026-12-05T00:00:00+00:00",
     "total_edge": 0.8,
+    "total_grade": "L",
     "total_line": 140.5,
     "total_pick": "over"
   },
@@ -1501,6 +1607,23 @@
     "total_line": 159.5,
     "total_pick": "under"
   },
+  "401909700": {
+    "away": "Dayton Flyers",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401909700",
+    "home": "Florida State Seminoles",
+    "home_spread": -10.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 70.6,
+    "projected_home": 75.5,
+    "spread_edge": -5.6,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-05T17:00:00+00:00",
+    "total_edge": -7.4,
+    "total_line": 153.5,
+    "total_pick": "under"
+  },
   "401909708": {
     "away": "Villanova Wildcats",
     "captured_utc": "2026-11-16T20:59:12.393659+00:00",
@@ -1562,6 +1685,23 @@
     "total_edge": -3.8,
     "total_grade": "W",
     "total_line": 151.5,
+    "total_pick": "under"
+  },
+  "401909711": {
+    "away": "Tarleton State Texans",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401909711",
+    "home": "Pittsburgh Panthers",
+    "home_spread": -22.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 65.3,
+    "projected_home": 78.8,
+    "spread_edge": -9.0,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-05T20:00:00+00:00",
+    "total_edge": -3.4,
+    "total_line": 147.5,
     "total_pick": "under"
   },
   "401909719": {
@@ -1812,6 +1952,23 @@
     "total_line": 156.5,
     "total_pick": "under"
   },
+  "401909754": {
+    "away": "Memphis Tigers",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401909754",
+    "home": "Baylor Bears",
+    "home_spread": -10.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 71.7,
+    "projected_home": 73.2,
+    "spread_edge": -9.0,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-05T17:00:00+00:00",
+    "total_edge": -12.6,
+    "total_line": 157.5,
+    "total_pick": "under"
+  },
   "401909762": {
     "away": "Portland Pilots",
     "captured_utc": "2026-11-18T15:08:54.713736+00:00",
@@ -1874,6 +2031,23 @@
     "total_grade": "W",
     "total_line": 143.5,
     "total_pick": "over"
+  },
+  "401909765": {
+    "away": "Colorado State Rams",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401909765",
+    "home": "Colorado Buffaloes",
+    "home_spread": -4.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 72.3,
+    "projected_home": 75.8,
+    "spread_edge": -1.0,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-06T03:00:00+00:00",
+    "total_edge": -3.4,
+    "total_line": 151.5,
+    "total_pick": "under"
   },
   "401909774": {
     "away": "Niagara Purple Eagles",
@@ -2085,6 +2259,8 @@
     "away": "Kansas State Wildcats",
     "captured_utc": "2026-12-03T22:03:20.967649+00:00",
     "event_id": "401909801",
+    "final_away": 57,
+    "final_home": 72,
     "home": "Seton Hall Pirates",
     "home_spread": -10.5,
     "model_version": "recent-scoring-v2",
@@ -2092,9 +2268,11 @@
     "projected_away": 68.4,
     "projected_home": 82.7,
     "spread_edge": 3.8,
+    "spread_grade": "W",
     "spread_pick": "home",
     "tip_utc": "2026-12-05T00:00:00+00:00",
     "total_edge": 4.6,
+    "total_grade": "L",
     "total_line": 146.5,
     "total_pick": "over"
   },
@@ -2459,6 +2637,8 @@
     "away": "UConn Huskies",
     "captured_utc": "2026-12-03T22:03:20.967649+00:00",
     "event_id": "401913532",
+    "final_away": 68,
+    "final_home": 90,
     "home": "Illinois Fighting Illini",
     "home_spread": -4.5,
     "model_version": "recent-scoring-v2",
@@ -2466,9 +2646,11 @@
     "projected_away": 71.4,
     "projected_home": 78.7,
     "spread_edge": 2.8,
+    "spread_grade": "W",
     "spread_pick": "home",
     "tip_utc": "2026-12-05T00:00:00+00:00",
     "total_edge": -10.4,
+    "total_grade": "W",
     "total_line": 160.5,
     "total_pick": "under"
   },
@@ -3015,6 +3197,23 @@
     "total_edge": -3.0,
     "total_grade": "W",
     "total_line": 146.5,
+    "total_pick": "under"
+  },
+  "401917558": {
+    "away": "Saint Mary's Gaels",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401917558",
+    "home": "Oklahoma State Cowboys",
+    "home_spread": -7.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 72.2,
+    "projected_home": 78.3,
+    "spread_edge": -1.4,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-05T20:15:00+00:00",
+    "total_edge": -8.0,
+    "total_line": 158.5,
     "total_pick": "under"
   },
   "401917916": {
@@ -3664,6 +3863,23 @@
     "total_line": 162.5,
     "total_pick": "under"
   },
+  "401919051": {
+    "away": "TCU Horned Frogs",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401919051",
+    "home": "Notre Dame Fighting Irish",
+    "home_spread": -1.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 72.4,
+    "projected_home": 75.2,
+    "spread_edge": 1.3,
+    "spread_pick": "home",
+    "tip_utc": "2026-12-05T19:00:00+00:00",
+    "total_edge": -4.9,
+    "total_line": 152.5,
+    "total_pick": "under"
+  },
   "401919784": {
     "away": "Le Moyne Dolphins",
     "captured_utc": "2026-11-20T15:07:42.561785+00:00",
@@ -3976,6 +4192,23 @@
     "total_edge": -3.6,
     "total_grade": "W",
     "total_line": 149.5,
+    "total_pick": "under"
+  },
+  "401920384": {
+    "away": "Virginia Tech Hokies",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401920384",
+    "home": "West Virginia Mountaineers",
+    "home_spread": -7.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 68.3,
+    "projected_home": 75.1,
+    "spread_edge": -0.7,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-05T21:30:00+00:00",
+    "total_edge": -1.1,
+    "total_line": 144.5,
     "total_pick": "under"
   },
   "401920426": {
@@ -4902,6 +5135,23 @@
     "total_line": 147.5,
     "total_pick": "under"
   },
+  "401920738": {
+    "away": "Northwestern Wildcats",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401920738",
+    "home": "BYU Cougars",
+    "home_spread": -14.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 69.7,
+    "projected_home": 75.2,
+    "spread_edge": -9.0,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-05T21:00:00+00:00",
+    "total_edge": -4.6,
+    "total_line": 149.5,
+    "total_pick": "under"
+  },
   "401920751": {
     "away": "Youngstown State Penguins",
     "captured_utc": "2026-11-18T15:08:54.713736+00:00",
@@ -5741,6 +5991,23 @@
     "total_line": 150.5,
     "total_pick": "under"
   },
+  "401921724": {
+    "away": "Stetson Hatters",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401921724",
+    "home": "Miami Hurricanes",
+    "home_spread": -35.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 61.8,
+    "projected_home": 88.3,
+    "spread_edge": -9.0,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-05T22:00:00+00:00",
+    "total_edge": -3.4,
+    "total_line": 153.5,
+    "total_pick": "under"
+  },
   "401921728": {
     "away": "Stanford Cardinal",
     "captured_utc": "2026-11-13T14:59:54.853551+00:00",
@@ -6114,6 +6381,23 @@
     "total_line": 152.5,
     "total_pick": "under"
   },
+  "401921805": {
+    "away": "App State Mountaineers",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401921805",
+    "home": "Kentucky Wildcats",
+    "home_spread": -17.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 67.6,
+    "projected_home": 76.1,
+    "spread_edge": -9.0,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-05T18:00:00+00:00",
+    "total_edge": 0.2,
+    "total_line": 143.5,
+    "total_pick": "over"
+  },
   "401921811": {
     "away": "Queens University Royals",
     "captured_utc": "2026-11-21T14:59:55.535860+00:00",
@@ -6134,6 +6418,23 @@
     "total_grade": "L",
     "total_line": 173.5,
     "total_pick": "under"
+  },
+  "401921812": {
+    "away": "Hofstra Pride",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401921812",
+    "home": "LSU Tigers",
+    "home_spread": -24.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 67.4,
+    "projected_home": 82.9,
+    "spread_edge": -9.0,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-05T19:00:00+00:00",
+    "total_edge": 8.8,
+    "total_line": 141.5,
+    "total_pick": "over"
   },
   "401921816": {
     "away": "Alcorn State Braves",
@@ -6429,6 +6730,23 @@
     "total_line": 152.5,
     "total_pick": "under"
   },
+  "401921880": {
+    "away": "USC Trojans",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401921880",
+    "home": "Oregon Ducks",
+    "home_spread": 4.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 75.0,
+    "projected_home": 71.5,
+    "spread_edge": 1.0,
+    "spread_pick": "home",
+    "tip_utc": "2026-12-05T21:00:00+00:00",
+    "total_edge": -7.0,
+    "total_line": 153.5,
+    "total_pick": "under"
+  },
   "401922232": {
     "away": "Queens University Royals",
     "captured_utc": "2026-11-29T14:58:38.133250+00:00",
@@ -6660,6 +6978,23 @@
     "total_line": 145.5,
     "total_pick": "over"
   },
+  "401925704": {
+    "away": "Texas State Bobcats",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401925704",
+    "home": "Houston Cougars",
+    "home_spread": -23.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 64.2,
+    "projected_home": 78.7,
+    "spread_edge": -9.0,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-05T22:30:00+00:00",
+    "total_edge": 7.4,
+    "total_line": 135.5,
+    "total_pick": "over"
+  },
   "401925734": {
     "away": "Mississippi Valley State Delta Devils",
     "captured_utc": "2026-12-01T16:15:16.741553+00:00",
@@ -6784,6 +7119,23 @@
     "total_edge": -6.9,
     "total_grade": "W",
     "total_line": 151.5,
+    "total_pick": "under"
+  },
+  "401925758": {
+    "away": "Drake Bulldogs",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401925758",
+    "home": "Michigan State Spartans",
+    "home_spread": -23.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 64.6,
+    "projected_home": 79.1,
+    "spread_edge": -9.0,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-05T19:30:00+00:00",
+    "total_edge": -0.8,
+    "total_line": 144.5,
     "total_pick": "under"
   },
   "401925865": {
@@ -7093,6 +7445,23 @@
     "total_line": 158.5,
     "total_pick": "under"
   },
+  "401929280": {
+    "away": "Saint Joseph's Hawks",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401929280",
+    "home": "Villanova Wildcats",
+    "home_spread": -10.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 71.1,
+    "projected_home": 72.6,
+    "spread_edge": -9.0,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-06T00:30:00+00:00",
+    "total_edge": -2.8,
+    "total_line": 146.5,
+    "total_pick": "under"
+  },
   "401929281": {
     "away": "Georgia Bulldogs",
     "captured_utc": "2026-11-26T15:16:23.600410+00:00",
@@ -7238,6 +7607,23 @@
     "total_edge": -10.7,
     "total_grade": "W",
     "total_line": 156.5,
+    "total_pick": "under"
+  },
+  "401929374": {
+    "away": "Oral Roberts Golden Eagles",
+    "captured_utc": "2026-12-05T14:56:30.414676+00:00",
+    "event_id": "401929374",
+    "home": "Arkansas Razorbacks",
+    "home_spread": -23.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 65.6,
+    "projected_home": 80.1,
+    "spread_edge": -9.0,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-05T21:00:00+00:00",
+    "total_edge": -5.8,
+    "total_line": 151.5,
     "total_pick": "under"
   },
   "401929459": {
