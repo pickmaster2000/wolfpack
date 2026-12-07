@@ -385,8 +385,8 @@ event_id,tip_utc,captured_utc,home,away,projected_home,projected_away,home_sprea
 401909791,2026-12-06T22:00:00+00:00,2026-12-05T21:00:12.299747+00:00,Missouri Tigers,Kansas Jayhawks,70.4,72.1,5.5,154.5,Draft Kings,recent-scoring-v2,3.8,-12.0,home,under,64,97,L,L
 401906855,2026-12-07T00:00:00+00:00,2026-12-05T21:00:12.299747+00:00,Tennessee Volunteers,NC State Wolfpack,73.9,70.8,-3.5,146.5,Draft Kings,recent-scoring-v2,-0.4,-1.8,away,under,78,79,W,L
 401918059,2026-12-07T01:00:00+00:00,2026-12-05T21:00:12.299747+00:00,California Golden Bears,Vanderbilt Commodores,71.4,73.4,9.5,151.5,Draft Kings,recent-scoring-v2,7.5,-6.7,home,under,70,87,L,L
-401921882,2026-12-08T00:00:00+00:00,2026-12-06T21:01:22.151599+00:00,Iowa Hawkeyes,Indiana Hoosiers,70.8,71.5,-2.5,139.5,Draft Kings,recent-scoring-v2,-3.2,2.8,away,over,,,,
-401920871,2026-12-08T00:00:00+00:00,2026-12-07T15:22:22.971218+00:00,Seton Hall Pirates,NJIT Highlanders,81.5,65.0,-25.5,136.5,Draft Kings,recent-scoring-v2,-9.0,10.0,away,over,,,,
 401906796,2026-12-08T00:00:00+00:00,2026-12-07T15:22:22.971218+00:00,Mississippi State Bulldogs,Alabama A&M Bulldogs,81.3,64.8,-25.5,145.5,Draft Kings,recent-scoring-v2,-9.0,0.6,away,over,,,,
+401920871,2026-12-08T00:00:00+00:00,2026-12-07T15:22:22.971218+00:00,Seton Hall Pirates,NJIT Highlanders,81.5,65.0,-25.5,136.5,Draft Kings,recent-scoring-v2,-9.0,10.0,away,over,,,,
+401921882,2026-12-08T00:00:00+00:00,2026-12-06T21:01:22.151599+00:00,Iowa Hawkeyes,Indiana Hoosiers,70.8,71.5,-2.5,139.5,Draft Kings,recent-scoring-v2,-3.2,2.8,away,over,,,,
 401918458,2026-12-08T01:00:00+00:00,2026-12-07T15:22:22.971218+00:00,Ole Miss Rebels,William & Mary Tribe,80.5,68.0,-21.5,155.5,Draft Kings,recent-scoring-v2,-9.0,-7.0,away,under,,,,
 401906810,2026-12-08T02:00:00+00:00,2026-12-07T15:22:22.971218+00:00,Oklahoma Sooners,Alabama State Hornets,78.7,63.2,-24.5,140.5,Draft Kings,recent-scoring-v2,-9.0,1.4,away,over,,,,
