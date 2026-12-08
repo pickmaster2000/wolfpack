@@ -1930,6 +1930,23 @@
     "total_line": 147.5,
     "total_pick": "under"
   },
+  "401909712": {
+    "away": "West Virginia Mountaineers",
+    "captured_utc": "2026-12-08T21:03:41.999710+00:00",
+    "event_id": "401909712",
+    "home": "Pittsburgh Panthers",
+    "home_spread": 1.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 67.2,
+    "projected_home": 72.2,
+    "spread_edge": 6.5,
+    "spread_pick": "home",
+    "tip_utc": "2026-12-09T23:00:00+00:00",
+    "total_edge": 2.9,
+    "total_line": 136.5,
+    "total_pick": "over"
+  },
   "401909719": {
     "away": "Lafayette Leopards",
     "captured_utc": "2026-11-21T14:59:55.535860+00:00",
@@ -6818,6 +6835,23 @@
     "total_line": 162.5,
     "total_pick": "under"
   },
+  "401921743": {
+    "away": "Utah State Aggies",
+    "captured_utc": "2026-12-08T21:03:41.999710+00:00",
+    "event_id": "401921743",
+    "home": "BYU Cougars",
+    "home_spread": -4.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 72.8,
+    "projected_home": 73.3,
+    "spread_edge": -4.0,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-10T03:00:00+00:00",
+    "total_edge": -17.4,
+    "total_line": 163.5,
+    "total_pick": "under"
+  },
   "401921748": {
     "away": "UMass Lowell River Hawks",
     "captured_utc": "2026-11-22T14:58:30.111135+00:00",
@@ -7577,6 +7611,40 @@
     "total_edge": 1.2,
     "total_line": 139.5,
     "total_pick": "over"
+  },
+  "401921886": {
+    "away": "Michigan State Spartans",
+    "captured_utc": "2026-12-08T21:03:41.999710+00:00",
+    "event_id": "401921886",
+    "home": "Maryland Terrapins",
+    "home_spread": 3.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 74.4,
+    "projected_home": 70.3,
+    "spread_edge": -0.6,
+    "spread_pick": "away",
+    "tip_utc": "2026-12-10T01:30:00+00:00",
+    "total_edge": -0.8,
+    "total_line": 145.5,
+    "total_pick": "under"
+  },
+  "401921887": {
+    "away": "Michigan Wolverines",
+    "captured_utc": "2026-12-08T21:03:41.999710+00:00",
+    "event_id": "401921887",
+    "home": "Rutgers Scarlet Knights",
+    "home_spread": 4.5,
+    "model_version": "recent-scoring-v2",
+    "odds_source": "DraftKings",
+    "projected_away": 72.5,
+    "projected_home": 76.0,
+    "spread_edge": 8.0,
+    "spread_pick": "home",
+    "tip_utc": "2026-12-09T23:30:00+00:00",
+    "total_edge": -13.0,
+    "total_line": 161.5,
+    "total_pick": "under"
   },
   "401922232": {
     "away": "Queens University Royals",
