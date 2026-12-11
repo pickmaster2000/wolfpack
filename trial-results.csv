@@ -415,7 +415,15 @@ event_id,tip_utc,captured_utc,home,away,projected_home,projected_away,home_sprea
 401909712,2026-12-09T23:00:00+00:00,2026-12-08T21:03:41.999710+00:00,Pittsburgh Panthers,West Virginia Mountaineers,72.2,67.2,1.5,136.5,DraftKings,recent-scoring-v2,6.5,2.9,home,over,59,93,L,W
 401921887,2026-12-09T23:30:00+00:00,2026-12-08T21:03:41.999710+00:00,Rutgers Scarlet Knights,Michigan Wolverines,76.0,72.5,4.5,161.5,DraftKings,recent-scoring-v2,8.0,-13.0,home,under,83,73,W,W
 401921886,2026-12-10T01:30:00+00:00,2026-12-08T21:03:41.999710+00:00,Maryland Terrapins,Michigan State Spartans,70.3,74.4,3.5,145.5,DraftKings,recent-scoring-v2,-0.6,-0.8,away,under,66,76,W,W
-401921743,2026-12-10T03:00:00+00:00,2026-12-08T21:03:41.999710+00:00,BYU Cougars,Utah State Aggies,73.3,72.8,-4.5,163.5,DraftKings,recent-scoring-v2,-4.0,-17.4,away,under,,,,
-401920385,2026-12-11T00:00:00+00:00,2026-12-10T05:02:44.537210+00:00,Virginia Tech Hokies,Maryland Eastern Shore Hawks,82.8,55.2,-36.5,132.5,DraftKings,recent-scoring-v2,-8.9,5.5,away,over,,,,
-401909778,2026-12-11T00:00:00+00:00,2026-12-10T05:02:44.537210+00:00,Iowa Hawkeyes,Iowa State Cyclones,72.1,70.7,1.5,133.5,DraftKings,recent-scoring-v2,2.9,9.3,home,over,,,,
-401918060,2026-12-11T03:00:00+00:00,2026-12-10T05:02:44.537210+00:00,California Golden Bears,SE Louisiana Lions,77.6,66.1,-20.5,143.5,DraftKings,recent-scoring-v2,-9.0,0.2,away,over,,,,
+401921743,2026-12-10T03:00:00+00:00,2026-12-08T21:03:41.999710+00:00,BYU Cougars,Utah State Aggies,73.3,72.8,-4.5,163.5,DraftKings,recent-scoring-v2,-4.0,-17.4,away,under,82,95,W,L
+401909778,2026-12-11T00:00:00+00:00,2026-12-10T05:02:44.537210+00:00,Iowa Hawkeyes,Iowa State Cyclones,72.1,70.7,1.5,133.5,DraftKings,recent-scoring-v2,2.9,9.3,home,over,61,73,L,W
+401920385,2026-12-11T00:00:00+00:00,2026-12-10T05:02:44.537210+00:00,Virginia Tech Hokies,Maryland Eastern Shore Hawks,82.8,55.2,-36.5,132.5,DraftKings,recent-scoring-v2,-8.9,5.5,away,over,83,51,W,W
+401918060,2026-12-11T03:00:00+00:00,2026-12-10T05:02:44.537210+00:00,California Golden Bears,SE Louisiana Lions,77.6,66.1,-20.5,143.5,DraftKings,recent-scoring-v2,-9.0,0.2,away,over,77,62,W,L
+401918963,2026-12-12T00:00:00+00:00,2026-12-11T07:08:37.130425+00:00,NC State Wolfpack,UNC Greensboro Spartans,81.2,65.8,-24.5,151.5,Draft Kings,recent-scoring-v2,-9.1,-4.5,away,under,,,,
+401906856,2026-12-12T01:00:00+00:00,2026-12-11T07:08:37.130425+00:00,Purdue Boilermakers,Tennessee Volunteers,70.0,72.5,2.5,136.5,Draft Kings,recent-scoring-v2,0.0,6.0,,over,,,,
+401909803,2026-12-12T01:30:00+00:00,2026-12-11T07:08:37.130425+00:00,Kansas State Wildcats,Wichita State Shockers,71.5,76.1,7.5,155.5,Draft Kings,recent-scoring-v2,2.9,-7.9,home,under,,,,
+401906765,2026-12-12T20:30:00+00:00,2026-12-11T07:08:37.130425+00:00,Alabama Crimson Tide,St. John's Red Storm,70.2,77.7,4.5,172.5,Draft Kings,recent-scoring-v2,-3.0,-24.6,away,under,,,,
+401918952,2026-12-12T21:00:00+00:00,2026-12-11T07:08:37.130425+00:00,Kentucky Wildcats,Louisville Cardinals,73.8,71.3,1.5,154.5,Draft Kings,recent-scoring-v2,4.0,-9.4,home,under,,,,
+401906872,2026-12-12T22:30:00+00:00,2026-12-11T07:08:37.130425+00:00,Texas Longhorns,Miami Hurricanes,74.7,72.5,-1.5,153.5,Draft Kings,recent-scoring-v2,0.7,-6.3,home,under,,,,
+401909792,2026-12-13T01:00:00+00:00,2026-12-11T07:08:37.130425+00:00,UConn Huskies,Kansas Jayhawks,72.5,71.2,1.5,149.5,Draft Kings,recent-scoring-v2,2.8,-5.8,home,under,,,,
+401909498,2026-12-13T03:00:00+00:00,2026-12-11T07:08:37.130425+00:00,Creighton Bluejays,Gonzaga Bulldogs,75.9,77.5,1.5,159.5,Draft Kings,recent-scoring-v2,-0.1,-6.1,away,under,,,,
