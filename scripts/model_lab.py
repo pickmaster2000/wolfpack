@@ -184,17 +184,18 @@ def main():
     now=clock()
     items,cache=read(DATA),read(CACHE)
     errors=[]
-    dates=[(now+timedelta(days=d)).strftime('%Y%m%d') for d in range(-14,2)]
+    dates=[(now+timedelta(days=d)).strftime('%Y%m%d') for d in range(-35,2)]
     def scoreboard(day):
         try:
             return day,fetch(API+'scoreboard?dates='+day+'&groups=50&limit=500').get('events',[]),None
         except Exception as e:
             return day,[],str(e)
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=7) as pool:
         daily=list(pool.map(scoreboard,dates))
     for day,_,error in daily:
         if error: errors.append(day+': '+error)
     events={str(e['id']):e for _,batch,_ in daily for e in batch if e.get('id') and tip(e)}
+    baseline_ids={str(e['id']) for _,batch,_ in daily[-16:] for e in batch if e.get('id')}
     history={}
     targets=[]
     for eid,e in sorted(events.items(),key=lambda kv:tip(kv[1])):
@@ -223,17 +224,28 @@ def main():
     team_ids={tid for *_,hi,ai in targets for tid in (hi,ai)}
     keep={eid for records in history.values() for eid,_,_,_ in records}
     cache={eid:v for eid,v in cache.items() if eid in keep}
-    needed=sorted({eid for tid in team_ids for eid,_,_,_ in history.get(tid,[])[-6:] if eid not in cache},
+    priority=[]
+    for _,_,_,_,_,hi,ai in targets:
+        for tid in (hi,ai):
+            recent=history.get(tid,[])[-6:]
+            have=sum(bool(cache.get(eid)) for eid,_,_,_ in recent)
+            for eid,_,_,_ in reversed(recent):
+                if have>=4: break
+                if eid not in cache:
+                    priority.append(eid)
+                    have+=1
+    extras=sorted({eid for tid in team_ids for eid,_,_,_ in history.get(tid,[])[-6:] if eid not in cache},
                   key=lambda eid:tip(events[eid]),reverse=True)
+    needed=list(dict.fromkeys(priority+extras))
     # Public feed, no paid key; cache verified results and cap each run's fetches.
-    request_ids=needed[:80]
+    request_ids=needed[:100]
     targets_by_id={t[0]:t for t in targets}
     markets={}
     def request_summary(eid):
         try: return eid,fetch(API+'summary?event='+eid),None
         except Exception as e: return eid,{},str(e)
     market_ids=[t[0] for t in targets if not t[2].get('odds')][:60]
-    with ThreadPoolExecutor(max_workers=5) as pool:
+    with ThreadPoolExecutor(max_workers=6) as pool:
         for eid,body,err in pool.map(request_summary,request_ids+market_ids):
             if err:
                 errors.append(eid+': '+err)
@@ -244,7 +256,7 @@ def main():
                 n=box_possessions(body)
                 if n is not None or body.get('boxscore',{}).get('teams'):
                     cache[eid]=n
-    baseline_history={tid:[(pf,pa) for _,_,pf,pa in recs] for tid,recs in history.items()}
+    baseline_history={tid:[(pf,pa) for eid,_,pf,pa in recs if eid in baseline_ids] for tid,recs in history.items()}
     fresh=0
     for eid,when,comp,h,a,hi,ai in targets:
         spread,total,provider=lines((comp.get('odds') or [markets.get(eid)])[0],h,a)
