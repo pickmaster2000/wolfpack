@@ -107,6 +107,20 @@ def bracket_report(records):
         'errors':errors,
     }
 
+def aligned_scores(item,h,a):
+    """Assign finals to the teams identified in the pre-tip capture."""
+    def name(s): return re.sub(r'[^a-z0-9]','',str(s or '').casefold())
+    current=(h,a)
+    scores=[int(c['score']) for c in current]
+    ids=[str((c.get('team') or {}).get('id') or '') for c in current]
+    names=[name((c.get('team') or {}).get('displayName')) for c in current]
+    wanted_ids=[str(item.get('home_id') or ''),str(item.get('away_id') or '')]
+    wanted_names=[name(item.get('home')),name(item.get('away'))]
+    for actual,wanted in ((ids,wanted_ids),(names,wanted_names)):
+        if all(actual) and all(wanted) and len(set(actual))==2 and set(actual)==set(wanted):
+            return tuple(scores[actual.index(k)] for k in wanted)
+    return None
+
 def grade(p,home,away):
     if p=='home':return 'P' if home==away else 'W' if home>away else 'L'
     if p=='away':return 'P' if home==away else 'W' if away>home else 'L'
@@ -139,8 +153,9 @@ for day in dates:
             if BRACKET:
                 status=event.get('status',{}).get('type',{})
                 if status.get('completed') and str(status.get('name','')).startswith('STATUS_FINAL') and numeric(h.get('score')) and numeric(a.get('score')):
-                    fh,fa=int(h['score']),int(a['score'])
-                    if fh!=fa:
+                    final=aligned_scores(item,h,a)
+                    if final is not None and final[0]!=final[1]:
+                        fh,fa=final
                         item.update(final_home=fh,final_away=fa,winner='home' if fh>fa else 'away')
                 continue
             if event.get('status',{}).get('type',{}).get('completed') and numeric(h.get('score')) and numeric(a.get('score')):
@@ -176,6 +191,7 @@ for day in dates:
             items[eid]={'event_id':eid,'tip_utc':tip.isoformat(),'captured_utc':captured.isoformat(),
                 'home':h.get('team',{}).get('displayName'),'away':a.get('team',{}).get('displayName'),
                 'projected_home':hp,'projected_away':ap,'home_spread':spread,
+                'home_id':str(h['team'].get('id') or ''),'away_id':str(a['team'].get('id') or ''),
                 'odds_source':provider,**picks}
             continue
         edge=hp-ap+spread if spread is not None else None
