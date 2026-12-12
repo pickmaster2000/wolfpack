@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Free, timestamped Wolfpack paper-trial tracker. No paid odds key required."""
-import csv, json, os, re, urllib.request
+import csv, json, os, re, urllib.request, sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -8,9 +8,18 @@ ROOT=Path(__file__).resolve().parents[1]
 PATH=ROOT/'trial-results.json'
 CSV=ROOT/'trial-results.csv'
 REPORT=ROOT/'trial-summary.json'
+BRACKET='--bracket' in sys.argv
+BRACKET_MARGIN=3.0
+BRACKET_VERSION='favorite-unless-upset-by-3-v1'
+if BRACKET:
+    PATH=ROOT/'bracket-trial-results.json'
+    REPORT=ROOT/'bracket-trial-summary.json'
 START=datetime(2026,11,11,tzinfo=timezone.utc)
 END=datetime(2026,12,12,tzinfo=timezone.utc)
 NOW=datetime.now(timezone.utc)
+if BRACKET:
+    START=datetime(2026,12,12,17,tzinfo=timezone.utc)
+    END=datetime(2027,1,11,tzinfo=timezone.utc)
 HEAD={'User-Agent':'WolfpackTrial/1.0 (college basketball statistics)','Accept':'application/json'}
 
 def fetch(url):
@@ -74,6 +83,30 @@ def lines(odds,h,a):
     t=float(total) if numeric(total) and float(total)>0 else None
     provider=(odds.get('provider') or {}).get('name') or 'ESPN'
     return home_line,t,provider
+def bracket_picks(projected_home, projected_away, home_spread):
+    """Compare all three rules on exactly the same games."""
+    margin=round(projected_home-projected_away, 1)
+    if not home_spread or not margin:
+        return None
+    favorite='home' if home_spread<0 else 'away'
+    original='home' if margin>0 else 'away'
+    candidate=original if original!=favorite and abs(margin)>=BRACKET_MARGIN else favorite
+    return dict(favorite=favorite, original=original, candidate=candidate)
+
+def bracket_report(records):
+    graded=[r for r in records if r.get('winner')]
+    disagreements=[r for r in graded if r['candidate']!=r['favorite']]
+    return {
+        'version':BRACKET_VERSION, 'upset_threshold_points':BRACKET_MARGIN,
+        'updated_utc':NOW.isoformat(), 'new_pick_cutoff_utc':END.isoformat(),
+        'captured_games':len(records), 'graded_games':len(graded),
+        'wins':{key:sum(r[key]==r['winner'] for r in graded)
+                for key in ('favorite','original','candidate')},
+        'candidate_vs_favorite_disagreements':len(disagreements),
+        'candidate_wins_on_disagreements':sum(r['candidate']==r['winner'] for r in disagreements),
+        'errors':errors,
+    }
+
 def grade(p,home,away):
     if p=='home':return 'P' if home==away else 'W' if home>away else 'L'
     if p=='away':return 'P' if home==away else 'W' if away>home else 'L'
@@ -103,6 +136,13 @@ for day in dates:
                 if tid:history.setdefault(tid,[]).append((float(team['score']),float(opponent['score'])))
         if eid in items:
             item=items[eid]
+            if BRACKET:
+                status=event.get('status',{}).get('type',{})
+                if status.get('completed') and str(status.get('name','')).startswith('STATUS_FINAL') and numeric(h.get('score')) and numeric(a.get('score')):
+                    fh,fa=int(h['score']),int(a['score'])
+                    if fh!=fa:
+                        item.update(final_home=fh,final_away=fa,winner='home' if fh>fa else 'away')
+                continue
             if event.get('status',{}).get('type',{}).get('completed') and numeric(h.get('score')) and numeric(a.get('score')):
                 item['final_home']=int(h['score']);item['final_away']=int(a['score'])
                 if item.get('spread_pick'):
@@ -128,6 +168,16 @@ for day in dates:
         prediction=model(h,a,history,spread)
         if prediction is None:continue
         hp,ap=prediction
+        if BRACKET:
+            captured=datetime.now(timezone.utc)
+            picks=bracket_picks(hp,ap,spread)
+            if not picks or not START<=captured<END or not captured<tip or not tip<END:
+                continue
+            items[eid]={'event_id':eid,'tip_utc':tip.isoformat(),'captured_utc':captured.isoformat(),
+                'home':h.get('team',{}).get('displayName'),'away':a.get('team',{}).get('displayName'),
+                'projected_home':hp,'projected_away':ap,'home_spread':spread,
+                'odds_source':provider,**picks}
+            continue
         edge=hp-ap+spread if spread is not None else None
         total_edge=hp+ap-total if total is not None else None
         items[eid]={'event_id':eid,'tip_utc':tip.isoformat(),'captured_utc':NOW.isoformat(),
@@ -140,6 +190,11 @@ for day in dates:
             'total_pick':('over' if total_edge>0 else 'under') if total_edge is not None and abs(total_edge)>.001 else None}
 # Never replace a captured pick with hindsight.
 PATH.write_text(json.dumps(items,indent=2,sort_keys=True)+'\n')
+if BRACKET:
+    summary=bracket_report(list(items.values()))
+    REPORT.write_text(json.dumps(summary,indent=2)+'\n')
+    print(json.dumps(summary,indent=2))
+    sys.exit(0)
 fields=['event_id','tip_utc','captured_utc','home','away','projected_home','projected_away','home_spread','total_line','odds_source','model_version','spread_edge','total_edge','spread_pick','total_pick','final_home','final_away','spread_grade','total_grade']
 with CSV.open('w',newline='') as f:
     writer=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore');writer.writeheader();writer.writerows(sorted(items.values(),key=lambda x:x['tip_utc']))
