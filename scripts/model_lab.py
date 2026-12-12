@@ -194,6 +194,53 @@ def paired_summary(items,key,metric):
         result[market]=picks(market)
     return result
 
+def team_ratings(finals,as_of):
+    """Ridge-regularized score-margin ratings from finals observed before capture."""
+    links={}
+    for when,hi,ai,hp,ap,neutral in finals:
+        if when>=as_of or hi==ai: continue
+        weight=2**(-(as_of-when).total_seconds()/(21*86400))
+        margin=max(-25,min(25,hp-ap-(0 if neutral else 2.5)))
+        links.setdefault(hi,[]).append((ai,margin,weight))
+        links.setdefault(ai,[]).append((hi,-margin,weight))
+    rating={tid:0.0 for tid in links}
+    for _ in range(35):
+        rating={tid:sum(w*(m+rating.get(opp,0)) for opp,m,w in edges)/(4+sum(w for _,_,w in edges))
+                for tid,edges in links.items()}
+    return {tid:r for tid,r in rating.items() if len(links[tid])>=5}
+
+def power_blend(ratings,hi,ai,neutral,spread):
+    if spread is None or hi not in ratings or ai not in ratings or neutral is None:
+        return None
+    independent=ratings[hi]-ratings[ai]+(0 if neutral else 2.5)
+    return round(.75*(-spread)+.25*independent,1)
+
+def make_market_comparison(rows):
+    relevant=[r for r in rows if r.get('power_margin') is not None and r.get('actual_margin') is not None and r.get('home_spread') is not None]
+    comp=[r for r in relevant if all(sign(x) for x in (r['power_margin'],r['baseline_margin'],r['home_spread'],r['actual_margin']))]
+    counts={}
+    for name,k,v in [('original','baseline_margin',1),('power_market_blend','power_margin',1),('market_only','home_spread',-1)]:
+        counts[name]={'winner_hits':sum(sign(v*r[k])==sign(r['actual_margin']) for r in comp),
+                      'mean_absolute_margin_error':round(mean(abs(v*r[k]-r['actual_margin']) for r in relevant),2) if relevant else None}
+    return {'winner_games_all_three':len(comp),'margin_games_all_three':len(relevant),'scores':counts,
+            'blend_vs_market_disagreements':sum(sign(r['power_margin'])!=sign(-r['home_spread']) for r in comp)}
+
+def totals_filter_report(rows):
+    # This filter abstains; it does not change the original model’s underlying picks.
+    all_results=[]
+    filtered=[]
+    for r in rows:
+        if r.get('total_line') is None or r.get('actual_total') is None: continue
+        edge=round(r['baseline_total']-r['total_line'],1)
+        if not sign(edge): continue
+        outcome=sign(r['actual_total']-r['total_line'])
+        grade='P' if not outcome else 'W' if sign(edge)==outcome else 'L'
+        all_results.append(grade)
+        if edge<=-2: filtered.append(grade)
+    def counts(grades):
+        return {key:grades.count(grade) for key,grade in [('wins','W'),('losses','L'),('pushes','P')]}
+    return {'unfiltered':counts(all_results),'original_unders_at_least_two_points':counts(filtered)}
+
 def main():
     now=clock()
     items,cache=read(DATA),read(CACHE)
@@ -211,6 +258,7 @@ def main():
     events={str(e['id']):e for _,batch,_ in daily for e in batch if e.get('id') and tip(e)}
     baseline_ids={str(e['id']) for _,batch,_ in daily[-16:] for e in batch if e.get('id')}
     history={}
+    rating_finals=[]
     targets=[]
     for eid,e in sorted(events.items(),key=lambda kv:tip(kv[1])):
         comp=(e.get('competitions') or [{}])[0]
@@ -225,6 +273,9 @@ def main():
         if when<now and status.get('completed') and str(status.get('name','')).startswith('STATUS_FINAL') and numeric(h.get('score')) and numeric(a.get('score')):
             hp,ap=float(h['score']),float(a['score'])
             if hp!=ap:
+                venue=comp.get('neutralSite')
+                if isinstance(venue,bool):
+                    rating_finals.append((when,hi,ai,hp,ap,venue))
                 history.setdefault(hi,[]).append((eid,ai,hp,ap))
                 history.setdefault(ai,[]).append((eid,hi,ap,hp))
                 if eid in items:
@@ -273,6 +324,7 @@ def main():
                 if n is not None or body.get('boxscore',{}).get('teams'):
                     cache[eid]=n
     baseline_history={tid:[(pf,pa) for eid,_,pf,pa in recs if eid in baseline_ids] for tid,recs in history.items()}
+    ratings=team_ratings(rating_finals,now)
     fresh=0
     for eid,when,comp,h,a,hi,ai in targets:
         spread,total,provider=lines((comp.get('odds') or [markets.get(eid)])[0],h,a)
@@ -295,6 +347,7 @@ def main():
                     'home_spread':spread,'total_line':total,'provider':provider,'neutral':neutral,
                     'baseline_margin':baseline_margin,'baseline_total':baseline_total,
                     'pace_total':pace,
+                    'power_margin':power_blend(ratings,hi,ai,comp.get('neutralSite'),spread),
                     'opponent_margin':round(adj[0]-adj[1],1) if adj is not None else None,
                     'neutral_margin':round(neutral_base[0]-neutral_base[1],1) if neutral_base is not None else None}
         fresh+=1
@@ -306,6 +359,9 @@ def main():
             'pace':paired_summary(rows,'pace_total','total'),
             'opponent':paired_summary(rows,'opponent_margin','margin'),
             'neutral':paired_summary(rows,'neutral_margin','margin'),
+            'power':paired_summary(rows,'power_margin','margin'),
+            'power_vs_market':make_market_comparison(rows),
+            'totals_paper_filter':totals_filter_report(rows),
             'source_error_count':len(errors),'source_errors':errors[:20]}
     write(DATA,items)
     write(CACHE,cache)
