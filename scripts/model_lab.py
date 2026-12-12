@@ -79,6 +79,20 @@ def lines(odds,h,a):
     provider=(odds.get('provider') or {}).get('name') or 'ESPN'
     return home_line,t,provider
 
+def aligned_scores(item,h,a):
+    """Assign finals to the teams identified in the pre-tip capture."""
+    def name(s): return re.sub(r'[^a-z0-9]','',str(s or '').casefold())
+    current=(h,a)
+    scores=[int(c['score']) for c in current]
+    ids=[str((c.get('team') or {}).get('id') or '') for c in current]
+    names=[name((c.get('team') or {}).get('displayName')) for c in current]
+    wanted_ids=[str(item.get('home_id') or ''),str(item.get('away_id') or '')]
+    wanted_names=[name(item.get('home')),name(item.get('away'))]
+    for actual,wanted in ((ids,wanted_ids),(names,wanted_names)):
+        if all(actual) and all(wanted) and len(set(actual))==2 and set(actual)==set(wanted):
+            return tuple(scores[actual.index(k)] for k in wanted)
+    return None
+
 def read(path):
     return json.loads(path.read_text()) if path.exists() else {}
 
@@ -214,7 +228,9 @@ def main():
                 history.setdefault(hi,[]).append((eid,ai,hp,ap))
                 history.setdefault(ai,[]).append((eid,hi,ap,hp))
                 if eid in items:
-                    items[eid].update(actual_margin=hp-ap,actual_total=hp+ap)
+                    final=aligned_scores(items[eid],h,a)
+                    if final is not None:
+                        items[eid].update(actual_margin=final[0]-final[1],actual_total=sum(final))
             continue
         if eid in items or not START<=now<END or not now<when<min(END,now+timedelta(days=2)):
             continue
@@ -275,6 +291,7 @@ def main():
         if not START<=captured<when<END: continue
         items[eid]={'captured_utc':captured.isoformat(),'tip_utc':when.isoformat(),
                     'home':h['team'].get('displayName'),'away':a['team'].get('displayName'),
+                    'home_id':hi,'away_id':ai,
                     'home_spread':spread,'total_line':total,'provider':provider,'neutral':neutral,
                     'baseline_margin':baseline_margin,'baseline_total':baseline_total,
                     'pace_total':pace,
