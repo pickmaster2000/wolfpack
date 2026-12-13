@@ -1,5 +1,7 @@
 {
   "401906765": {
+    "actual_margin": 7,
+    "actual_total": 173,
     "away": "St. John's Red Storm",
     "baseline_margin": -7.4,
     "baseline_total": 146,
@@ -14,7 +16,27 @@
     "tip_utc": "2026-12-12T20:30:00+00:00",
     "total_line": 175.5
   },
+  "401906787": {
+    "away": "Alabama A&M Bulldogs",
+    "away_id": "2010",
+    "baseline_margin": 19.5,
+    "baseline_total": 143.7,
+    "captured_utc": "2026-12-13T08:55:20.137211+00:00",
+    "home": "Georgia Bulldogs",
+    "home_id": "61",
+    "home_spread": -28.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": 19.5,
+    "pace_total": 151.5,
+    "power_margin": 23.0,
+    "provider": "Draft Kings",
+    "tip_utc": "2026-12-13T19:00:00+00:00",
+    "total_line": 151.5
+  },
   "401906797": {
+    "actual_margin": 14,
+    "actual_total": 132,
     "away": "Mississippi State Bulldogs",
     "baseline_margin": 4.2,
     "baseline_total": 144.4,
@@ -30,6 +52,8 @@
     "total_line": 143.5
   },
   "401906811": {
+    "actual_margin": 4,
+    "actual_total": 154,
     "away": "Oklahoma State Cowboys",
     "baseline_margin": 0.3,
     "baseline_total": 140.9,
@@ -45,6 +69,8 @@
     "total_line": 147.5
   },
   "401906872": {
+    "actual_margin": 5,
+    "actual_total": 165,
     "away": "Miami Hurricanes",
     "baseline_margin": 2.5,
     "baseline_total": 145.3,
@@ -60,6 +86,8 @@
     "total_line": 153.5
   },
   "401909498": {
+    "actual_margin": 4,
+    "actual_total": 142,
     "away": "Gonzaga Bulldogs",
     "baseline_margin": -2.2,
     "baseline_total": 148.4,
@@ -75,6 +103,8 @@
     "total_line": 160.5
   },
   "401909510": {
+    "actual_margin": 2,
+    "actual_total": 170,
     "away": "DePaul Blue Demons",
     "baseline_margin": 3,
     "baseline_total": 148.6,
@@ -90,6 +120,8 @@
     "total_line": 147.5
   },
   "401909549": {
+    "actual_margin": 19,
+    "actual_total": 165,
     "away": "Florida International Panthers",
     "baseline_margin": 14.5,
     "baseline_total": 149.5,
@@ -105,6 +137,8 @@
     "total_line": 167.5
   },
   "401909701": {
+    "actual_margin": 5,
+    "actual_total": 185,
     "away": "Florida State Seminoles",
     "baseline_margin": 7.3,
     "baseline_total": 148.3,
@@ -120,6 +154,8 @@
     "total_line": 170.5
   },
   "401909722": {
+    "actual_margin": 40,
+    "actual_total": 142,
     "away": "Mercyhurst Lakers",
     "baseline_margin": 14.5,
     "baseline_total": 143.3,
@@ -135,6 +171,8 @@
     "total_line": 133.5
   },
   "401909746": {
+    "actual_margin": 31,
+    "actual_total": 233,
     "away": "Tennessee Tech Golden Eagles",
     "baseline_margin": 14.5,
     "baseline_total": 148.1,
@@ -150,6 +188,8 @@
     "total_line": 175.5
   },
   "401909766": {
+    "actual_margin": -2,
+    "actual_total": 142,
     "away": "Central Arkansas Bears",
     "baseline_margin": 2.5,
     "baseline_total": 145.1,
@@ -164,7 +204,27 @@
     "tip_utc": "2026-12-13T02:00:00+00:00",
     "total_line": 148.5
   },
+  "401909779": {
+    "away": "North Carolina Central Eagles",
+    "away_id": "2428",
+    "baseline_margin": 32.5,
+    "baseline_total": 139.9,
+    "captured_utc": "2026-12-13T08:55:20.139091+00:00",
+    "home": "Iowa State Cyclones",
+    "home_id": "66",
+    "home_spread": -41.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": 32.5,
+    "pace_total": 139.9,
+    "power_margin": 34.3,
+    "provider": "Draft Kings",
+    "tip_utc": "2026-12-13T23:00:00+00:00",
+    "total_line": 136.5
+  },
   "401909792": {
+    "actual_margin": 7,
+    "actual_total": 161,
     "away": "Kansas Jayhawks",
     "baseline_margin": 0.6,
     "baseline_total": 145.2,
@@ -180,6 +240,8 @@
     "total_line": 148.5
   },
   "401916309": {
+    "actual_margin": 1,
+    "actual_total": 169,
     "away": "Minnesota Golden Gophers",
     "baseline_margin": 7.5,
     "baseline_total": 145.9,
@@ -195,6 +257,8 @@
     "total_line": 144.5
   },
   "401916321": {
+    "actual_margin": 3,
+    "actual_total": 173,
     "away": "Ohio State Buckeyes",
     "baseline_margin": 3.2,
     "baseline_total": 144,
@@ -210,6 +274,8 @@
     "total_line": 149.5
   },
   "401917908": {
+    "actual_margin": 50,
+    "actual_total": 168,
     "away": "West Georgia Wolves",
     "baseline_margin": 32.5,
     "baseline_total": 146.1,
@@ -224,7 +290,27 @@
     "tip_utc": "2026-12-12T19:00:00+00:00",
     "total_line": 158.5
   },
+  "401917972": {
+    "away": "Abilene Christian Wildcats",
+    "away_id": "2000",
+    "baseline_margin": 3.6,
+    "baseline_total": 144.0,
+    "captured_utc": "2026-12-13T08:55:20.137733+00:00",
+    "home": "Utah Utes",
+    "home_id": "254",
+    "home_spread": -12.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": 3.6,
+    "pace_total": 146.3,
+    "power_margin": 8.6,
+    "provider": "Draft Kings",
+    "tip_utc": "2026-12-13T20:00:00+00:00",
+    "total_line": 140.5
+  },
   "401917986": {
+    "actual_margin": 27,
+    "actual_total": 143,
     "away": "UL Monroe Warhawks",
     "baseline_margin": 21.5,
     "baseline_total": 147.1,
@@ -240,6 +326,8 @@
     "total_line": 149.5
   },
   "401918061": {
+    "actual_margin": 18,
+    "actual_total": 162,
     "away": "UC Riverside Highlanders",
     "baseline_margin": 6.5,
     "baseline_total": 144.1,
@@ -255,6 +343,8 @@
     "total_line": 151.5
   },
   "401918079": {
+    "actual_margin": 16,
+    "actual_total": 122,
     "away": "Clemson Tigers",
     "baseline_margin": 7,
     "baseline_total": 140.4,
@@ -270,6 +360,8 @@
     "total_line": 143.5
   },
   "401918952": {
+    "actual_margin": 2,
+    "actual_total": 134,
     "away": "Louisville Cardinals",
     "baseline_margin": 3.3,
     "baseline_total": 144.9,
@@ -285,6 +377,8 @@
     "total_line": 152.5
   },
   "401920162": {
+    "actual_margin": 41,
+    "actual_total": 155,
     "away": "Cal State Fullerton Titans",
     "baseline_margin": 13.5,
     "baseline_total": 149.5,
@@ -299,7 +393,45 @@
     "tip_utc": "2026-12-12T21:30:00+00:00",
     "total_line": 172.5
   },
+  "401920386": {
+    "away": "Radford Highlanders",
+    "away_id": "2515",
+    "baseline_margin": 10.5,
+    "baseline_total": 146.9,
+    "captured_utc": "2026-12-13T08:55:20.136904+00:00",
+    "home": "Virginia Tech Hokies",
+    "home_id": "259",
+    "home_spread": -19.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": 10.5,
+    "pace_total": 146.0,
+    "power_margin": 15.5,
+    "provider": "Draft Kings",
+    "tip_utc": "2026-12-13T18:00:00+00:00",
+    "total_line": 144.5
+  },
+  "401920432": {
+    "away": "Western Carolina Catamounts",
+    "away_id": "2717",
+    "baseline_margin": 18.5,
+    "baseline_total": 142.3,
+    "captured_utc": "2026-12-13T08:55:20.136561+00:00",
+    "home": "Virginia Cavaliers",
+    "home_id": "258",
+    "home_spread": -27.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": 18.5,
+    "pace_total": 142.0,
+    "power_margin": 22.3,
+    "provider": "Draft Kings",
+    "tip_utc": "2026-12-13T17:00:00+00:00",
+    "total_line": 148.5
+  },
   "401920465": {
+    "actual_margin": 30,
+    "actual_total": 164,
     "away": "Butler Bulldogs",
     "baseline_margin": 4.6,
     "baseline_total": 144.2,
@@ -314,7 +446,27 @@
     "tip_utc": "2026-12-12T19:00:00+00:00",
     "total_line": 152.5
   },
+  "401920729": {
+    "away": "Western Illinois Leathernecks",
+    "away_id": "2710",
+    "baseline_margin": 24.5,
+    "baseline_total": 143.7,
+    "captured_utc": "2026-12-13T08:55:20.138846+00:00",
+    "home": "Iowa Hawkeyes",
+    "home_id": "2294",
+    "home_spread": -33.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": 24.5,
+    "pace_total": 140.0,
+    "power_margin": 27.0,
+    "provider": "Draft Kings",
+    "tip_utc": "2026-12-13T23:00:00+00:00",
+    "total_line": 132.5
+  },
   "401920757": {
+    "actual_margin": 9,
+    "actual_total": 143,
     "away": "Youngstown State Penguins",
     "baseline_margin": 8.5,
     "baseline_total": 142.5,
@@ -329,7 +481,27 @@
     "tip_utc": "2026-12-12T21:00:00+00:00",
     "total_line": 143.5
   },
+  "401920801": {
+    "away": "Alabama State Hornets",
+    "away_id": "2011",
+    "baseline_margin": 27.5,
+    "baseline_total": 142.3,
+    "captured_utc": "2026-12-13T08:55:20.138290+00:00",
+    "home": "Auburn Tigers",
+    "home_id": "2",
+    "home_spread": -36.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": 27.5,
+    "pace_total": 144.1,
+    "power_margin": 31.2,
+    "provider": "Draft Kings",
+    "tip_utc": "2026-12-13T21:00:00+00:00",
+    "total_line": 144.5
+  },
   "401920891": {
+    "actual_margin": -3,
+    "actual_total": 131,
     "away": "Seton Hall Pirates",
     "baseline_margin": -1.4,
     "baseline_total": 143.6,
@@ -345,6 +517,8 @@
     "total_line": 139.5
   },
   "401921690": {
+    "actual_margin": 8,
+    "actual_total": 158,
     "away": "Missouri Tigers",
     "baseline_margin": 10.7,
     "baseline_total": 146.5,
@@ -359,7 +533,45 @@
     "tip_utc": "2026-12-13T00:00:00+00:00",
     "total_line": 149.5
   },
+  "401921705": {
+    "away": "LSU Tigers",
+    "away_id": "99",
+    "baseline_margin": 4.1,
+    "baseline_total": 144.9,
+    "captured_utc": "2026-12-13T08:55:20.138028+00:00",
+    "home": "Houston Cougars",
+    "home_id": "248",
+    "home_spread": -11.5,
+    "neutral": true,
+    "neutral_margin": 2.5,
+    "opponent_margin": 4.3,
+    "pace_total": 148.2,
+    "power_margin": 9.9,
+    "provider": "Draft Kings",
+    "tip_utc": "2026-12-13T20:30:00+00:00",
+    "total_line": 144.5
+  },
+  "401921769": {
+    "away": "Coppin State Eagles",
+    "away_id": "2154",
+    "baseline_margin": 31.5,
+    "baseline_total": 142.7,
+    "captured_utc": "2026-12-13T08:55:20.137488+00:00",
+    "home": "West Virginia Mountaineers",
+    "home_id": "277",
+    "home_spread": -40.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": 31.5,
+    "pace_total": 137.4,
+    "power_margin": 33.8,
+    "provider": "Draft Kings",
+    "tip_utc": "2026-12-13T20:00:00+00:00",
+    "total_line": 135.5
+  },
   "401921888": {
+    "actual_margin": 52,
+    "actual_total": 178,
     "away": "Penn State Nittany Lions",
     "baseline_margin": 19.5,
     "baseline_total": 148.9,
@@ -375,6 +587,8 @@
     "total_line": 178.5
   },
   "401921889": {
+    "actual_margin": 16,
+    "actual_total": 164,
     "away": "Northwestern Wildcats",
     "baseline_margin": 8.5,
     "baseline_total": 146.9,
@@ -389,7 +603,27 @@
     "tip_utc": "2026-12-12T21:30:00+00:00",
     "total_line": 151.5
   },
+  "401921890": {
+    "away": "UCLA Bruins",
+    "away_id": "26",
+    "baseline_margin": -2.8,
+    "baseline_total": 146.4,
+    "captured_utc": "2026-12-13T08:55:20.139370+00:00",
+    "home": "Washington Huskies",
+    "home_id": "264",
+    "home_spread": 9.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": -3.3,
+    "pace_total": 145.2,
+    "power_margin": -7.4,
+    "provider": "Draft Kings",
+    "tip_utc": "2026-12-14T01:00:00+00:00",
+    "total_line": 145.5
+  },
   "401924813": {
+    "actual_margin": 28,
+    "actual_total": 138,
     "away": "Merrimack Warriors",
     "baseline_margin": 19.5,
     "baseline_total": 142.3,
@@ -405,6 +639,8 @@
     "total_line": 133.5
   },
   "401926074": {
+    "actual_margin": 14,
+    "actual_total": 144,
     "away": "Indiana State Sycamores",
     "baseline_margin": 10.5,
     "baseline_total": 143.3,
@@ -418,5 +654,23 @@
     "provider": "DraftKings",
     "tip_utc": "2026-12-12T21:00:00+00:00",
     "total_line": 146.5
+  },
+  "401929360": {
+    "away": "UT Arlington Mavericks",
+    "away_id": "250",
+    "baseline_margin": 14.5,
+    "baseline_total": 148.7,
+    "captured_utc": "2026-12-13T08:55:20.138585+00:00",
+    "home": "Arkansas Razorbacks",
+    "home_id": "8",
+    "home_spread": -23.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": 14.5,
+    "pace_total": 152.0,
+    "power_margin": 19.8,
+    "provider": "Draft Kings",
+    "tip_utc": "2026-12-13T22:00:00+00:00",
+    "total_line": 156.5
   }
 }

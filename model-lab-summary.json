@@ -1,63 +1,87 @@
 {
   "capture_end_utc": "2027-01-11T00:00:00+00:00",
-  "captured_games": 28,
-  "graded_games": 0,
+  "captured_games": 39,
+  "graded_games": 28,
   "neutral": {
-    "baseline_mean_absolute_error": null,
-    "candidate_mean_absolute_error": null,
-    "captured": 7,
-    "graded": 0,
+    "baseline_mean_absolute_error": 5.37,
+    "candidate_mean_absolute_error": 5.81,
+    "captured": 8,
+    "graded": 7,
     "spread": {
-      "baseline_hits": 0,
+      "baseline_hits": 5,
       "baseline_no_pick": 0,
-      "candidate_disagreement_hits": 0,
-      "candidate_hits": 0,
+      "candidate_disagreement_hits": 1,
+      "candidate_hits": 5,
       "candidate_no_pick": 0,
-      "comparable": 0,
-      "disagreements": 0
+      "comparable": 7,
+      "disagreements": 2
     },
     "winner": {
-      "baseline_hits": 0,
+      "baseline_hits": 6,
       "baseline_no_pick": 0,
       "candidate_disagreement_hits": 0,
-      "candidate_hits": 0,
+      "candidate_hits": 4,
       "candidate_no_pick": 0,
-      "comparable": 0,
-      "disagreements": 0
+      "comparable": 7,
+      "disagreements": 2
     }
   },
-  "neutral_games_captured": 7,
-  "new_games": 28,
+  "neutral_games_captured": 8,
+  "new_games": 11,
   "opponent": {
-    "baseline_mean_absolute_error": null,
-    "candidate_mean_absolute_error": null,
-    "captured": 28,
-    "graded": 0,
+    "baseline_mean_absolute_error": 9.23,
+    "candidate_mean_absolute_error": 9.24,
+    "captured": 39,
+    "graded": 28,
     "spread": {
-      "baseline_hits": 0,
+      "baseline_hits": 14,
       "baseline_no_pick": 0,
       "candidate_disagreement_hits": 0,
-      "candidate_hits": 0,
-      "candidate_no_pick": 0,
-      "comparable": 0,
+      "candidate_hits": 14,
+      "candidate_no_pick": 1,
+      "comparable": 27,
       "disagreements": 0
     },
     "winner": {
-      "baseline_hits": 0,
+      "baseline_hits": 25,
       "baseline_no_pick": 0,
       "candidate_disagreement_hits": 0,
-      "candidate_hits": 0,
+      "candidate_hits": 25,
       "candidate_no_pick": 0,
-      "comparable": 0,
+      "comparable": 28,
       "disagreements": 0
     }
   },
   "pace": {
+    "baseline_mean_absolute_error": 19.82,
+    "candidate_mean_absolute_error": 17.25,
+    "captured": 30,
+    "graded": 19,
+    "total": {
+      "baseline_hits": 10,
+      "baseline_no_pick": 0,
+      "candidate_disagreement_hits": 0,
+      "candidate_hits": 9,
+      "candidate_no_pick": 0,
+      "comparable": 19,
+      "disagreements": 1
+    }
+  },
+  "power": {
     "baseline_mean_absolute_error": null,
     "candidate_mean_absolute_error": null,
-    "captured": 19,
+    "captured": 11,
     "graded": 0,
-    "total": {
+    "spread": {
+      "baseline_hits": 0,
+      "baseline_no_pick": 0,
+      "candidate_disagreement_hits": 0,
+      "candidate_hits": 0,
+      "candidate_no_pick": 0,
+      "comparable": 0,
+      "disagreements": 0
+    },
+    "winner": {
       "baseline_hits": 0,
       "baseline_no_pick": 0,
       "candidate_disagreement_hits": 0,
@@ -67,8 +91,39 @@
       "disagreements": 0
     }
   },
+  "power_vs_market": {
+    "blend_vs_market_disagreements": 0,
+    "margin_games_all_three": 0,
+    "scores": {
+      "market_only": {
+        "mean_absolute_margin_error": null,
+        "winner_hits": 0
+      },
+      "original": {
+        "mean_absolute_margin_error": null,
+        "winner_hits": 0
+      },
+      "power_market_blend": {
+        "mean_absolute_margin_error": null,
+        "winner_hits": 0
+      }
+    },
+    "winner_games_all_three": 0
+  },
   "source_error_count": 0,
   "source_errors": [],
-  "updated_utc": "2026-12-12T17:21:18.321709+00:00",
+  "totals_paper_filter": {
+    "original_unders_at_least_two_points": {
+      "losses": 11,
+      "pushes": 0,
+      "wins": 10
+    },
+    "unfiltered": {
+      "losses": 13,
+      "pushes": 0,
+      "wins": 15
+    }
+  },
+  "updated_utc": "2026-12-13T08:55:20.139382+00:00",
   "version": "isolated-model-lab-v1"
 }
