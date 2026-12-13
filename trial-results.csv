@@ -422,8 +422,8 @@ event_id,tip_utc,captured_utc,home,away,projected_home,projected_away,home_sprea
 401918963,2026-12-12T00:00:00+00:00,2026-12-11T07:08:37.130425+00:00,NC State Wolfpack,UNC Greensboro Spartans,81.2,65.8,-24.5,151.5,Draft Kings,recent-scoring-v2,-9.1,-4.5,away,under,80,49,L,W
 401906856,2026-12-12T01:00:00+00:00,2026-12-11T07:08:37.130425+00:00,Purdue Boilermakers,Tennessee Volunteers,70.0,72.5,2.5,136.5,Draft Kings,recent-scoring-v2,0.0,6.0,,over,90,63,,W
 401909803,2026-12-12T01:30:00+00:00,2026-12-11T07:08:37.130425+00:00,Kansas State Wildcats,Wichita State Shockers,71.5,76.1,7.5,155.5,Draft Kings,recent-scoring-v2,2.9,-7.9,home,under,75,69,W,W
-401906765,2026-12-12T20:30:00+00:00,2026-12-11T07:08:37.130425+00:00,Alabama Crimson Tide,St. John's Red Storm,70.2,77.7,4.5,172.5,Draft Kings,recent-scoring-v2,-3.0,-24.6,away,under,,,,
-401918952,2026-12-12T21:00:00+00:00,2026-12-11T07:08:37.130425+00:00,Kentucky Wildcats,Louisville Cardinals,73.8,71.3,1.5,154.5,Draft Kings,recent-scoring-v2,4.0,-9.4,home,under,,,,
-401906872,2026-12-12T22:30:00+00:00,2026-12-11T07:08:37.130425+00:00,Texas Longhorns,Miami Hurricanes,74.7,72.5,-1.5,153.5,Draft Kings,recent-scoring-v2,0.7,-6.3,home,under,,,,
-401909792,2026-12-13T01:00:00+00:00,2026-12-11T07:08:37.130425+00:00,UConn Huskies,Kansas Jayhawks,72.5,71.2,1.5,149.5,Draft Kings,recent-scoring-v2,2.8,-5.8,home,under,,,,
-401909498,2026-12-13T03:00:00+00:00,2026-12-11T07:08:37.130425+00:00,Creighton Bluejays,Gonzaga Bulldogs,75.9,77.5,1.5,159.5,Draft Kings,recent-scoring-v2,-0.1,-6.1,away,under,,,,
+401906765,2026-12-12T20:30:00+00:00,2026-12-11T07:08:37.130425+00:00,Alabama Crimson Tide,St. John's Red Storm,70.2,77.7,4.5,172.5,Draft Kings,recent-scoring-v2,-3.0,-24.6,away,under,90,83,L,L
+401918952,2026-12-12T21:00:00+00:00,2026-12-11T07:08:37.130425+00:00,Kentucky Wildcats,Louisville Cardinals,73.8,71.3,1.5,154.5,Draft Kings,recent-scoring-v2,4.0,-9.4,home,under,68,66,W,W
+401906872,2026-12-12T22:30:00+00:00,2026-12-11T07:08:37.130425+00:00,Texas Longhorns,Miami Hurricanes,74.7,72.5,-1.5,153.5,Draft Kings,recent-scoring-v2,0.7,-6.3,home,under,85,80,W,L
+401909792,2026-12-13T01:00:00+00:00,2026-12-11T07:08:37.130425+00:00,UConn Huskies,Kansas Jayhawks,72.5,71.2,1.5,149.5,Draft Kings,recent-scoring-v2,2.8,-5.8,home,under,84,77,W,L
+401909498,2026-12-13T03:00:00+00:00,2026-12-11T07:08:37.130425+00:00,Creighton Bluejays,Gonzaga Bulldogs,75.9,77.5,1.5,159.5,Draft Kings,recent-scoring-v2,-0.1,-6.1,away,under,73,69,L,W
