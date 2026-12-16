@@ -1,6 +1,6 @@
 {
   "capture_end_utc": "2027-01-11T00:00:00+00:00",
-  "captured_games": 74,
+  "captured_games": 79,
   "graded_games": 57,
   "neutral": {
     "baseline_mean_absolute_error": 7.06,
@@ -27,11 +27,11 @@
     }
   },
   "neutral_games_captured": 10,
-  "new_games": 17,
+  "new_games": 5,
   "opponent": {
     "baseline_mean_absolute_error": 10.91,
     "candidate_mean_absolute_error": 10.9,
-    "captured": 74,
+    "captured": 79,
     "graded": 57,
     "spread": {
       "baseline_hits": 23,
@@ -55,7 +55,7 @@
   "pace": {
     "baseline_mean_absolute_error": 16.95,
     "candidate_mean_absolute_error": 15.3,
-    "captured": 65,
+    "captured": 70,
     "graded": 48,
     "total": {
       "baseline_hits": 24,
@@ -70,7 +70,7 @@
   "power": {
     "baseline_mean_absolute_error": 12.53,
     "candidate_mean_absolute_error": 10.07,
-    "captured": 46,
+    "captured": 51,
     "graded": 29,
     "spread": {
       "baseline_hits": 9,
@@ -124,6 +124,6 @@
       "wins": 30
     }
   },
-  "updated_utc": "2026-12-16T07:12:49.746352+00:00",
+  "updated_utc": "2026-12-16T22:24:41.365936+00:00",
   "version": "isolated-model-lab-v1"
 }
