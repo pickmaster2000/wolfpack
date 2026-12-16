@@ -85,6 +85,22 @@
     "tip_utc": "2026-12-16T00:30:00+00:00",
     "winner": "home"
   },
+  "401906812": {
+    "away": "Jackson State Tigers",
+    "away_id": "2296",
+    "candidate": "home",
+    "captured_utc": "2026-12-16T22:18:54.569198+00:00",
+    "event_id": "401906812",
+    "favorite": "home",
+    "home": "Oklahoma Sooners",
+    "home_id": "201",
+    "home_spread": -29.5,
+    "odds_source": "Draft Kings",
+    "original": "home",
+    "projected_away": 60.2,
+    "projected_home": 80.7,
+    "tip_utc": "2026-12-18T02:00:00+00:00"
+  },
   "401906857": {
     "away": "Morehead State Eagles",
     "away_id": "2413",
@@ -170,6 +186,22 @@
     "projected_home": 83.4,
     "tip_utc": "2026-12-16T00:00:00+00:00",
     "winner": "home"
+  },
+  "401909691": {
+    "away": "Grambling Tigers",
+    "away_id": "2755",
+    "candidate": "home",
+    "captured_utc": "2026-12-16T22:18:54.569100+00:00",
+    "event_id": "401909691",
+    "favorite": "home",
+    "home": "Duke Blue Devils",
+    "home_id": "150",
+    "home_spread": -34.5,
+    "odds_source": "Draft Kings",
+    "original": "home",
+    "projected_away": 58.2,
+    "projected_home": 83.7,
+    "tip_utc": "2026-12-18T01:00:00+00:00"
   },
   "401909702": {
     "away": "Jacksonville Dolphins",
@@ -527,6 +559,22 @@
     "tip_utc": "2026-12-13T23:00:00+00:00",
     "winner": "home"
   },
+  "401920730": {
+    "away": "Bethune-Cookman Wildcats",
+    "away_id": "2065",
+    "candidate": "home",
+    "captured_utc": "2026-12-16T22:18:54.569157+00:00",
+    "event_id": "401920730",
+    "favorite": "home",
+    "home": "Iowa Hawkeyes",
+    "home_id": "2294",
+    "home_spread": -25.5,
+    "odds_source": "Draft Kings",
+    "original": "home",
+    "projected_away": 63.0,
+    "projected_home": 79.5,
+    "tip_utc": "2026-12-18T02:00:00+00:00"
+  },
   "401920754": {
     "away": "Youngstown State Penguins",
     "away_id": "2754",
@@ -584,6 +632,22 @@
     "tip_utc": "2026-12-16T01:00:00+00:00",
     "winner": "home"
   },
+  "401920813": {
+    "away": "Holy Cross Crusaders",
+    "away_id": "107",
+    "candidate": "home",
+    "captured_utc": "2026-12-16T22:18:54.569049+00:00",
+    "event_id": "401920813",
+    "favorite": "home",
+    "home": "Texas A&M Aggies",
+    "home_id": "245",
+    "home_spread": -41.5,
+    "odds_source": "Draft Kings",
+    "original": "home",
+    "projected_away": 57.5,
+    "projected_home": 90.0,
+    "tip_utc": "2026-12-18T00:00:00+00:00"
+  },
   "401920892": {
     "away": "UNC Greensboro Spartans",
     "away_id": "2430",
@@ -602,6 +666,22 @@
     "projected_home": 76.9,
     "tip_utc": "2026-12-16T00:00:00+00:00",
     "winner": "home"
+  },
+  "401920927": {
+    "away": "Mount St. Mary's Mountaineers",
+    "away_id": "116",
+    "candidate": "home",
+    "captured_utc": "2026-12-16T22:18:54.568992+00:00",
+    "event_id": "401920927",
+    "favorite": "home",
+    "home": "Nebraska Cornhuskers",
+    "home_id": "158",
+    "home_spread": -34.5,
+    "odds_source": "Draft Kings",
+    "original": "home",
+    "projected_away": 59.7,
+    "projected_home": 85.2,
+    "tip_utc": "2026-12-18T00:00:00+00:00"
   },
   "401921137": {
     "away": "Incarnate Word Cardinals",
