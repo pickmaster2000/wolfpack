@@ -1,5 +1,7 @@
 {
   "401902285": {
+    "actual_margin": 40,
+    "actual_total": 136,
     "away": "South Carolina Upstate Spartans",
     "away_id": "2908",
     "baseline_margin": 13.5,
@@ -35,6 +37,8 @@
     "total_line": 175.5
   },
   "401906766": {
+    "actual_margin": -11,
+    "actual_total": 193,
     "away": "Alabama Crimson Tide",
     "away_id": "333",
     "baseline_margin": 1.5,
@@ -73,6 +77,8 @@
     "total_line": 151.5
   },
   "401906788": {
+    "actual_margin": 19,
+    "actual_total": 161,
     "away": "West Georgia Wolves",
     "away_id": "2698",
     "baseline_margin": 21.5,
@@ -163,6 +169,8 @@
     "total_line": 144.5
   },
   "401906857": {
+    "actual_margin": 41,
+    "actual_total": 123,
     "away": "Morehead State Eagles",
     "away_id": "2413",
     "baseline_margin": 22.5,
@@ -198,6 +206,8 @@
     "total_line": 153.5
   },
   "401906873": {
+    "actual_margin": 12,
+    "actual_total": 164,
     "away": "Memphis Tigers",
     "away_id": "235",
     "baseline_margin": 10.5,
@@ -270,6 +280,8 @@
     "total_line": 147.5
   },
   "401909521": {
+    "actual_margin": 18,
+    "actual_total": 176,
     "away": "Sacred Heart Pioneers",
     "away_id": "2529",
     "baseline_margin": 12.5,
@@ -360,6 +372,8 @@
     "total_line": 170.5
   },
   "401909702": {
+    "actual_margin": 13,
+    "actual_total": 155,
     "away": "Jacksonville Dolphins",
     "away_id": "294",
     "baseline_margin": 14.5,
@@ -415,6 +429,8 @@
     "total_line": 133.5
   },
   "401909723": {
+    "actual_margin": 57,
+    "actual_total": 151,
     "away": "Canisius Golden Griffins",
     "away_id": "2099",
     "baseline_margin": 22.5,
@@ -601,6 +617,8 @@
     "total_line": 144.5
   },
   "401916310": {
+    "actual_margin": 17,
+    "actual_total": 127,
     "away": "Texas Southern Tigers",
     "away_id": "2640",
     "baseline_margin": 21.5,
@@ -656,6 +674,8 @@
     "total_line": 143.5
   },
   "401917180": {
+    "actual_margin": 18,
+    "actual_total": 152,
     "away": "UT Martin Skyhawks",
     "away_id": "2630",
     "baseline_margin": -0.5,
@@ -674,6 +694,8 @@
     "total_line": 147.5
   },
   "401917576": {
+    "actual_margin": 7,
+    "actual_total": 143,
     "away": "Portland Pilots",
     "away_id": "2501",
     "baseline_margin": 3.3,
@@ -817,6 +839,8 @@
     "total_line": 152.5
   },
   "401918953": {
+    "actual_margin": 16,
+    "actual_total": 130,
     "away": "Long Island University Sharks",
     "away_id": "112358",
     "baseline_margin": 23.5,
@@ -835,6 +859,8 @@
     "total_line": 151.5
   },
   "401919044": {
+    "actual_margin": 15,
+    "actual_total": 143,
     "away": "Oral Roberts Golden Eagles",
     "away_id": "198",
     "baseline_margin": 15.5,
@@ -853,6 +879,8 @@
     "total_line": 154.5
   },
   "401919834": {
+    "actual_margin": 8,
+    "actual_total": 142,
     "away": "Mercyhurst Lakers",
     "away_id": "2385",
     "baseline_margin": 7.5,
@@ -906,6 +934,24 @@
     "provider": "Draft Kings",
     "tip_utc": "2026-12-13T18:00:00+00:00",
     "total_line": 144.5
+  },
+  "401920419": {
+    "away": "High Point Panthers",
+    "away_id": "2272",
+    "baseline_margin": 3.1,
+    "baseline_total": 145.3,
+    "captured_utc": "2026-12-17T19:25:41.857123+00:00",
+    "home": "LSU Tigers",
+    "home_id": "99",
+    "home_spread": -9.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": 3.6,
+    "pace_total": 152.5,
+    "power_margin": 6.9,
+    "provider": "DraftKings",
+    "tip_utc": "2026-12-19T01:00:00+00:00",
+    "total_line": 154.5
   },
   "401920432": {
     "actual_margin": 38,
@@ -1270,6 +1316,8 @@
     "total_line": 147.5
   },
   "401921758": {
+    "actual_margin": -9,
+    "actual_total": 161,
     "away": "Florida International Panthers",
     "away_id": "2229",
     "baseline_margin": 8.4,
@@ -1308,6 +1356,8 @@
     "total_line": 135.5
   },
   "401921770": {
+    "actual_margin": 17,
+    "actual_total": 147,
     "away": "Northern Arizona Lumberjacks",
     "away_id": "2464",
     "baseline_margin": 19.5,
@@ -1414,6 +1464,8 @@
     "total_line": 146.5
   },
   "401926136": {
+    "actual_margin": 18,
+    "actual_total": 152,
     "away": "Saint Peter's Peacocks",
     "away_id": "2612",
     "baseline_margin": 13.5,
