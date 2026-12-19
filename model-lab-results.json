@@ -452,6 +452,8 @@
     "total_line": 136.5
   },
   "401909714": {
+    "actual_margin": 7,
+    "actual_total": 147,
     "away": "Georgia State Panthers",
     "away_id": "2247",
     "baseline_margin": 10.5,
@@ -673,6 +675,8 @@
     "total_line": 136.5
   },
   "401909780": {
+    "actual_margin": -14,
+    "actual_total": 124,
     "away": "Iowa State Cyclones",
     "away_id": "66",
     "baseline_margin": -22.5,
@@ -726,6 +730,8 @@
     "total_line": 158.5
   },
   "401909804": {
+    "actual_margin": 12,
+    "actual_total": 164,
     "away": "Little Rock Trojans",
     "away_id": "2031",
     "baseline_margin": 5.5,
@@ -744,6 +750,8 @@
     "total_line": 157.5
   },
   "401911353": {
+    "actual_margin": 4,
+    "actual_total": 180,
     "away": "Grand Canyon Lopes",
     "away_id": "2253",
     "baseline_margin": 7.4,
@@ -762,6 +770,8 @@
     "total_line": 149.5
   },
   "401911477": {
+    "actual_margin": 6,
+    "actual_total": 116,
     "away": "San Jos\u00e9 State Spartans",
     "away_id": "23",
     "baseline_margin": 4.0,
@@ -818,6 +828,8 @@
     "total_line": 152.5
   },
   "401916294": {
+    "actual_margin": 35,
+    "actual_total": 149,
     "away": "Missouri Tigers",
     "away_id": "142",
     "baseline_margin": 12.5,
@@ -1224,6 +1236,24 @@
     "tip_utc": "2026-12-17T01:00:00+00:00",
     "total_line": 154.5
   },
+  "401919053": {
+    "away": "Holy Cross Crusaders",
+    "away_id": "107",
+    "baseline_margin": 27.5,
+    "baseline_total": 142.9,
+    "captured_utc": "2026-12-19T18:55:49.784386+00:00",
+    "home": "TCU Horned Frogs",
+    "home_id": "2628",
+    "home_spread": -36.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": 27.5,
+    "pace_total": 146.0,
+    "power_margin": 29.8,
+    "provider": "DraftKings",
+    "tip_utc": "2026-12-19T22:00:00+00:00",
+    "total_line": 148.5
+  },
   "401919834": {
     "actual_margin": 8,
     "actual_total": 142,
@@ -1318,6 +1348,8 @@
     "total_line": 154.5
   },
   "401920419": {
+    "actual_margin": 39,
+    "actual_total": 187,
     "away": "High Point Panthers",
     "away_id": "2272",
     "baseline_margin": 3.1,
@@ -1598,6 +1630,24 @@
     "provider": "DraftKings",
     "tip_utc": "2026-12-18T00:00:00+00:00",
     "total_line": 162.5
+  },
+  "401920883": {
+    "away": "Jacksonville Dolphins",
+    "away_id": "294",
+    "baseline_margin": 18.5,
+    "baseline_total": 145.1,
+    "captured_utc": "2026-12-19T18:55:49.784061+00:00",
+    "home": "USC Trojans",
+    "home_id": "30",
+    "home_spread": -27.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": 18.5,
+    "pace_total": 147.9,
+    "power_margin": 23.2,
+    "provider": "DraftKings",
+    "tip_utc": "2026-12-19T21:30:00+00:00",
+    "total_line": 150.5
   },
   "401920891": {
     "actual_margin": -3,
