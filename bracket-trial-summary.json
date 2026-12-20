@@ -1,16 +1,16 @@
 {
   "version": "favorite-unless-upset-by-3-v1",
   "upset_threshold_points": 3.0,
-  "updated_utc": "2026-12-20T18:45:30.749369+00:00",
+  "updated_utc": "2026-12-20T23:47:42.371119+00:00",
   "new_pick_cutoff_utc": "2027-01-11T00:00:00+00:00",
-  "captured_games": 96,
-  "graded_games": 85,
+  "captured_games": 111,
+  "graded_games": 93,
   "wins": {
-    "favorite": 74,
-    "original": 73,
-    "candidate": 74
+    "favorite": 81,
+    "original": 81,
+    "candidate": 82
   },
-  "candidate_vs_favorite_disagreements": 0,
-  "candidate_wins_on_disagreements": 0,
+  "candidate_vs_favorite_disagreements": 1,
+  "candidate_wins_on_disagreements": 1,
   "errors": []
 }
