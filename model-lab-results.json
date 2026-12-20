@@ -228,6 +228,24 @@
     "tip_utc": "2026-12-17T01:00:00+00:00",
     "total_line": 142.5
   },
+  "401906858": {
+    "away": "Marist Red Foxes",
+    "away_id": "2368",
+    "baseline_margin": 19.5,
+    "baseline_total": 140.9,
+    "captured_utc": "2026-12-20T18:56:58.204641+00:00",
+    "home": "Tennessee Volunteers",
+    "home_id": "2633",
+    "home_spread": -28.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": 19.5,
+    "pace_total": 136.5,
+    "power_margin": 23.1,
+    "provider": "Draft Kings",
+    "tip_utc": "2026-12-20T21:00:00+00:00",
+    "total_line": 131.5
+  },
   "401906872": {
     "actual_margin": 5,
     "actual_total": 165,
@@ -377,6 +395,8 @@
     "total_line": 167.5
   },
   "401909560": {
+    "actual_margin": 36,
+    "actual_total": 128,
     "away": "New Haven Chargers",
     "away_id": "2441",
     "baseline_margin": 16.5,
@@ -624,6 +644,8 @@
     "total_line": 175.5
   },
   "401909747": {
+    "actual_margin": 9,
+    "actual_total": 153,
     "away": "Arkansas Razorbacks",
     "away_id": "8",
     "baseline_margin": 5.1,
@@ -642,6 +664,8 @@
     "total_line": 159.5
   },
   "401909756": {
+    "actual_margin": -9,
+    "actual_total": 149,
     "away": "Baylor Bears",
     "away_id": "239",
     "baseline_margin": -0.5,
@@ -697,6 +721,8 @@
     "total_line": 156.5
   },
   "401909768": {
+    "actual_margin": 7,
+    "actual_total": 147,
     "away": "Colorado Buffaloes",
     "away_id": "38",
     "baseline_margin": 0.7,
@@ -1190,6 +1216,24 @@
     "tip_utc": "2026-12-12T20:00:00+00:00",
     "total_line": 151.5
   },
+  "401918062": {
+    "away": "Southern Jaguars",
+    "away_id": "2582",
+    "baseline_margin": 14.5,
+    "baseline_total": 149.3,
+    "captured_utc": "2026-12-20T18:56:58.204375+00:00",
+    "home": "California Golden Bears",
+    "home_id": "25",
+    "home_spread": -23.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": 14.5,
+    "pace_total": 154.9,
+    "power_margin": 19.9,
+    "provider": "Draft Kings",
+    "tip_utc": "2026-12-20T20:00:00+00:00",
+    "total_line": 155.5
+  },
   "401918079": {
     "actual_margin": 16,
     "actual_total": 122,
@@ -1228,6 +1272,8 @@
     "total_line": 134.5
   },
   "401918081": {
+    "actual_margin": 13,
+    "actual_total": 113,
     "away": "Clemson Tigers",
     "away_id": "228",
     "baseline_margin": 6.9,
@@ -1303,6 +1349,8 @@
     "total_line": 140.5
   },
   "401918964": {
+    "actual_margin": 18,
+    "actual_total": 150,
     "away": "NC State Wolfpack",
     "away_id": "152",
     "baseline_margin": 9.0,
@@ -1379,6 +1427,8 @@
     "total_line": 148.5
   },
   "401919053": {
+    "actual_margin": 23,
+    "actual_total": 157,
     "away": "Holy Cross Crusaders",
     "away_id": "107",
     "baseline_margin": 27.5,
@@ -1587,6 +1637,8 @@
     "total_line": 152.5
   },
   "401920466": {
+    "actual_margin": 11,
+    "actual_total": 133,
     "away": "DePaul Blue Demons",
     "away_id": "305",
     "baseline_margin": 6.3,
@@ -1625,6 +1677,8 @@
     "total_line": 143.5
   },
   "401920572": {
+    "actual_margin": 9,
+    "actual_total": 163,
     "away": "Villanova Wildcats",
     "away_id": "222",
     "baseline_margin": 3.2,
@@ -1643,6 +1697,8 @@
     "total_line": 148.5
   },
   "401920573": {
+    "actual_margin": 22,
+    "actual_total": 128,
     "away": "Xavier Musketeers",
     "away_id": "2752",
     "baseline_margin": 5.5,
@@ -1915,6 +1971,8 @@
     "total_line": 138.5
   },
   "401921675": {
+    "actual_margin": 2,
+    "actual_total": 150,
     "away": "Gonzaga Bulldogs",
     "away_id": "2250",
     "baseline_margin": 8.3,
@@ -1933,6 +1991,8 @@
     "total_line": 150.5
   },
   "401921677": {
+    "actual_margin": 1,
+    "actual_total": 139,
     "away": "BYU Cougars",
     "away_id": "252",
     "baseline_margin": -1.2,
@@ -2088,6 +2148,8 @@
     "total_line": 167.5
   },
   "401921761": {
+    "actual_margin": -11,
+    "actual_total": 147,
     "away": "Sam Houston Bearkats",
     "away_id": "2534",
     "baseline_margin": 4.3,
