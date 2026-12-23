@@ -765,6 +765,8 @@
     "total_line": 143.5
   },
   "401909724": {
+    "actual_margin": 48,
+    "actual_total": 136,
     "away": "Binghamton Bearcats",
     "away_id": "2066",
     "baseline_margin": 19.5,
@@ -823,6 +825,8 @@
     "total_line": 142.5
   },
   "401909736": {
+    "actual_margin": 18,
+    "actual_total": 170,
     "away": "Presbyterian Blue Hose",
     "away_id": "2506",
     "baseline_margin": 9.5,
@@ -1440,6 +1444,8 @@
     "total_line": 143.5
   },
   "401916323": {
+    "actual_margin": 19,
+    "actual_total": 129,
     "away": "Mississippi Valley State Delta Devils",
     "away_id": "2400",
     "baseline_margin": 23.5,
@@ -2783,6 +2789,24 @@
     "tip_utc": "2026-12-15T03:00:00+00:00",
     "total_line": 154.5
   },
+  "401921738": {
+    "away": "Idaho Vandals",
+    "away_id": "70",
+    "baseline_margin": 12.5,
+    "baseline_total": 147.9,
+    "captured_utc": "2026-12-23T00:50:12.793641+00:00",
+    "home": "Arizona State Sun Devils",
+    "home_id": "9",
+    "home_spread": -21.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": 12.5,
+    "pace_total": 146.1,
+    "power_margin": 17.3,
+    "provider": "DraftKings",
+    "tip_utc": "2026-12-24T01:00:00+00:00",
+    "total_line": 146.5
+  },
   "401921744": {
     "actual_margin": 49,
     "actual_total": 163,
@@ -2996,6 +3020,8 @@
     "total_line": 137.5
   },
   "401921823": {
+    "actual_margin": 36,
+    "actual_total": 160,
     "away": "North Carolina Central Eagles",
     "away_id": "2428",
     "baseline_margin": 18.5,
@@ -3220,6 +3246,8 @@
     "total_line": 135.5
   },
   "401926139": {
+    "actual_margin": 32,
+    "actual_total": 132,
     "away": "UC Riverside Highlanders",
     "away_id": "27",
     "baseline_margin": 19.5,
@@ -3276,6 +3304,8 @@
     "total_line": 156.5
   },
   "401929376": {
+    "actual_margin": 29,
+    "actual_total": 141,
     "away": "Southern Miss Golden Eagles",
     "away_id": "2572",
     "baseline_margin": 18.5,
