@@ -251,6 +251,8 @@
     "total_line": 144.5
   },
   "401906813": {
+    "actual_margin": 22,
+    "actual_total": 124,
     "away": "Oklahoma Sooners",
     "away_id": "201",
     "baseline_margin": 3.4,
@@ -420,6 +422,8 @@
     "total_line": 147.5
   },
   "401909511": {
+    "actual_margin": 37,
+    "actual_total": 125,
     "away": "Canisius Golden Griffins",
     "away_id": "2099",
     "baseline_margin": 26.5,
@@ -515,6 +519,8 @@
     "total_line": 125.5
   },
   "401909561": {
+    "actual_margin": 2,
+    "actual_total": 112,
     "away": "Stonehill Skyhawks",
     "away_id": "284",
     "baseline_margin": 14.5,
@@ -650,6 +656,8 @@
     "total_line": 149.5
   },
   "401909704": {
+    "actual_margin": 3,
+    "actual_total": 149,
     "away": "Bethune-Cookman Wildcats",
     "away_id": "2065",
     "baseline_margin": 12.5,
@@ -1076,6 +1084,8 @@
     "total_line": 158.5
   },
   "401909794": {
+    "actual_margin": 30,
+    "actual_total": 152,
     "away": "Indiana State Sycamores",
     "away_id": "282",
     "baseline_margin": 23.5,
@@ -1134,6 +1144,8 @@
     "total_line": 154.5
   },
   "401911063": {
+    "actual_margin": 31,
+    "actual_total": 145,
     "away": "Central Michigan Chippewas",
     "away_id": "2117",
     "baseline_margin": 19.5,
@@ -1292,6 +1304,8 @@
     "total_line": 148.5
   },
   "401916295": {
+    "actual_margin": 31,
+    "actual_total": 153,
     "away": "Fairleigh Dickinson Knights",
     "away_id": "161",
     "baseline_margin": 25.5,
@@ -1464,6 +1478,8 @@
     "total_line": 152.5
   },
   "401917179": {
+    "actual_margin": -11,
+    "actual_total": 121,
     "away": "Saint Joseph's Hawks",
     "away_id": "2603",
     "baseline_margin": -3.8,
@@ -1633,6 +1649,8 @@
     "total_line": 155.5
   },
   "401918063": {
+    "actual_margin": 16,
+    "actual_total": 130,
     "away": "Northeastern Huskies",
     "away_id": "111",
     "baseline_margin": 11.0,
@@ -1865,6 +1883,8 @@
     "total_line": 148.5
   },
   "401919054": {
+    "actual_margin": 20,
+    "actual_total": 178,
     "away": "Houston Christian Huskies",
     "away_id": "2277",
     "baseline_margin": 14.5,
@@ -1883,6 +1903,8 @@
     "total_line": 148.5
   },
   "401919742": {
+    "actual_margin": 23,
+    "actual_total": 119,
     "away": "Chicago State Cougars",
     "away_id": "2130",
     "baseline_margin": 19.5,
@@ -1998,6 +2020,8 @@
     "total_line": 145.5
   },
   "401920314": {
+    "actual_margin": 10,
+    "actual_total": 158,
     "away": "Longwood Lancers",
     "away_id": "2344",
     "baseline_margin": 1.5,
@@ -2253,6 +2277,8 @@
     "total_line": 150.5
   },
   "401920574": {
+    "actual_margin": 6,
+    "actual_total": 136,
     "away": "Creighton Bluejays",
     "away_id": "156",
     "baseline_margin": 1.8,
@@ -2271,6 +2297,8 @@
     "total_line": 160.5
   },
   "401920575": {
+    "actual_margin": 9,
+    "actual_total": 137,
     "away": "Providence Friars",
     "away_id": "2507",
     "baseline_margin": 0.9,
@@ -2520,6 +2548,8 @@
     "total_line": 179.5
   },
   "401920854": {
+    "actual_margin": 13,
+    "actual_total": 131,
     "away": "St. Thomas Tommies",
     "away_id": "2900",
     "baseline_margin": 3.0,
@@ -2595,6 +2625,8 @@
     "total_line": 135.5
   },
   "401920898": {
+    "actual_margin": 31,
+    "actual_total": 111,
     "away": "Purdue Fort Wayne Mastodons",
     "away_id": "2870",
     "baseline_margin": 16.5,
@@ -2828,6 +2860,8 @@
     "total_line": 170.5
   },
   "401921745": {
+    "actual_margin": 29,
+    "actual_total": 127,
     "away": "La Salle Explorers",
     "away_id": "2325",
     "baseline_margin": 18.5,
@@ -2866,6 +2900,8 @@
     "total_line": 147.5
   },
   "401921751": {
+    "actual_margin": 18,
+    "actual_total": 128,
     "away": "Marist Red Foxes",
     "away_id": "2368",
     "baseline_margin": 20.5,
@@ -2924,6 +2960,8 @@
     "total_line": 149.5
   },
   "401921762": {
+    "actual_margin": 10,
+    "actual_total": 126,
     "away": "Southern Utah Thunderbirds",
     "away_id": "253",
     "baseline_margin": 6.5,
@@ -3002,6 +3040,8 @@
     "total_line": 136.5
   },
   "401921813": {
+    "actual_margin": 17,
+    "actual_total": 149,
     "away": "Louisiana Ragin' Cajuns",
     "away_id": "309",
     "baseline_margin": 18.5,
@@ -3171,6 +3211,8 @@
     "total_line": 146.5
   },
   "401925759": {
+    "actual_margin": 43,
+    "actual_total": 157,
     "away": "Oakland Golden Grizzlies",
     "away_id": "2473",
     "baseline_margin": 18.5,
@@ -3266,6 +3308,8 @@
     "total_line": 152.5
   },
   "401926775": {
+    "actual_margin": 20,
+    "actual_total": 144,
     "away": "Western Michigan Broncos",
     "away_id": "2711",
     "baseline_margin": 12.5,
