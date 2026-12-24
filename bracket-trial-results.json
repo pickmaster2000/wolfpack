@@ -1849,6 +1849,8 @@
     "captured_utc": "2026-12-22T20:30:33.737291+00:00",
     "event_id": "401920576",
     "favorite": "away",
+    "final_away": 80,
+    "final_home": 77,
     "home": "Butler Bulldogs",
     "home_id": "2086",
     "home_spread": 7.5,
@@ -1856,7 +1858,8 @@
     "original": "away",
     "projected_away": 72.4,
     "projected_home": 70.4,
-    "tip_utc": "2026-12-23T23:00:00+00:00"
+    "tip_utc": "2026-12-23T23:00:00+00:00",
+    "winner": "away"
   },
   "401920577": {
     "away": "St. John's Red Storm",
@@ -1865,6 +1868,8 @@
     "captured_utc": "2026-12-22T20:30:33.737338+00:00",
     "event_id": "401920577",
     "favorite": "away",
+    "final_away": 75,
+    "final_home": 68,
     "home": "Seton Hall Pirates",
     "home_id": "2550",
     "home_spread": 8.5,
@@ -1872,7 +1877,8 @@
     "original": "away",
     "projected_away": 71.7,
     "projected_home": 71.4,
-    "tip_utc": "2026-12-24T01:00:00+00:00"
+    "tip_utc": "2026-12-24T01:00:00+00:00",
+    "winner": "away"
   },
   "401920578": {
     "away": "Georgetown Hoyas",
@@ -2280,6 +2286,8 @@
     "captured_utc": "2026-12-23T00:41:26.392079+00:00",
     "event_id": "401921738",
     "favorite": "home",
+    "final_away": 60,
+    "final_home": 72,
     "home": "Arizona State Sun Devils",
     "home_id": "9",
     "home_spread": -21.5,
@@ -2287,7 +2295,8 @@
     "original": "home",
     "projected_away": 67.7,
     "projected_home": 80.2,
-    "tip_utc": "2026-12-24T01:00:00+00:00"
+    "tip_utc": "2026-12-24T01:00:00+00:00",
+    "winner": "home"
   },
   "401921744": {
     "away": "Weber State Wildcats",
