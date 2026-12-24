@@ -1,7 +1,7 @@
 {
   "capture_end_utc": "2027-01-11T00:00:00+00:00",
   "captured_games": 173,
-  "graded_games": 169,
+  "graded_games": 170,
   "neutral": {
     "baseline_mean_absolute_error": 8.46,
     "candidate_mean_absolute_error": 8.7,
@@ -29,86 +29,86 @@
   "neutral_games_captured": 36,
   "new_games": 0,
   "opponent": {
-    "baseline_mean_absolute_error": 11.05,
-    "candidate_mean_absolute_error": 11.04,
+    "baseline_mean_absolute_error": 11.09,
+    "candidate_mean_absolute_error": 11.07,
     "captured": 173,
-    "graded": 169,
+    "graded": 170,
     "spread": {
       "baseline_hits": 85,
       "baseline_no_pick": 0,
       "candidate_disagreement_hits": 1,
       "candidate_hits": 86,
       "candidate_no_pick": 2,
-      "comparable": 167,
+      "comparable": 168,
       "disagreements": 1
     },
     "winner": {
-      "baseline_hits": 154,
+      "baseline_hits": 155,
       "baseline_no_pick": 0,
       "candidate_disagreement_hits": 0,
-      "candidate_hits": 154,
+      "candidate_hits": 155,
       "candidate_no_pick": 0,
-      "comparable": 169,
+      "comparable": 170,
       "disagreements": 0
     }
   },
   "pace": {
-    "baseline_mean_absolute_error": 15.0,
-    "candidate_mean_absolute_error": 13.86,
+    "baseline_mean_absolute_error": 14.9,
+    "candidate_mean_absolute_error": 13.79,
     "captured": 164,
-    "graded": 160,
+    "graded": 161,
     "total": {
-      "baseline_hits": 86,
+      "baseline_hits": 87,
       "baseline_no_pick": 0,
       "candidate_disagreement_hits": 15,
       "candidate_hits": 93,
       "candidate_no_pick": 1,
-      "comparable": 159,
-      "disagreements": 23
+      "comparable": 160,
+      "disagreements": 24
     }
   },
   "power": {
-    "baseline_mean_absolute_error": 11.42,
-    "candidate_mean_absolute_error": 10.0,
+    "baseline_mean_absolute_error": 11.46,
+    "candidate_mean_absolute_error": 10.01,
     "captured": 145,
-    "graded": 141,
+    "graded": 142,
     "spread": {
       "baseline_hits": 72,
       "baseline_no_pick": 0,
       "candidate_disagreement_hits": 1,
       "candidate_hits": 70,
       "candidate_no_pick": 1,
-      "comparable": 140,
+      "comparable": 141,
       "disagreements": 4
     },
     "winner": {
-      "baseline_hits": 129,
+      "baseline_hits": 130,
       "baseline_no_pick": 0,
       "candidate_disagreement_hits": 3,
-      "candidate_hits": 128,
+      "candidate_hits": 129,
       "candidate_no_pick": 0,
-      "comparable": 141,
+      "comparable": 142,
       "disagreements": 7
     }
   },
   "power_vs_market": {
     "blend_vs_market_disagreements": 0,
-    "margin_games_all_three": 141,
+    "margin_games_all_three": 142,
     "scores": {
       "market_only": {
-        "mean_absolute_margin_error": 9.53,
-        "winner_hits": 128
-      },
-      "original": {
-        "mean_absolute_margin_error": 11.42,
+        "mean_absolute_margin_error": 9.52,
         "winner_hits": 129
       },
+      "original": {
+        "mean_absolute_margin_error": 11.46,
+        "winner_hits": 130
+      },
       "power_market_blend": {
-        "mean_absolute_margin_error": 10.0,
-        "winner_hits": 128
+        "mean_absolute_margin_error": 10.01,
+        "winner_hits": 129
       }
     },
-    "winner_games_all_three": 141
+    "winner_games_all_three": 142
   },
   "source_error_count": 0,
   "source_errors": [],
@@ -121,9 +121,9 @@
     "unfiltered": {
       "losses": 77,
       "pushes": 0,
-      "wins": 92
+      "wins": 93
     }
   },
-  "updated_utc": "2026-12-23T20:16:16.811127+00:00",
+  "updated_utc": "2026-12-24T00:57:25.317191+00:00",
   "version": "isolated-model-lab-v1"
 }
