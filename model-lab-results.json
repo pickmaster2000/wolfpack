@@ -2317,6 +2317,8 @@
     "total_line": 144.5
   },
   "401920576": {
+    "actual_margin": -3,
+    "actual_total": 157,
     "away": "Marquette Golden Eagles",
     "away_id": "269",
     "baseline_margin": -2.0,
@@ -2335,6 +2337,8 @@
     "total_line": 145.5
   },
   "401920577": {
+    "actual_margin": -7,
+    "actual_total": 143,
     "away": "St. John's Red Storm",
     "away_id": "2599",
     "baseline_margin": -0.3,
@@ -2824,6 +2828,8 @@
     "total_line": 154.5
   },
   "401921738": {
+    "actual_margin": 12,
+    "actual_total": 132,
     "away": "Idaho Vandals",
     "away_id": "70",
     "baseline_margin": 12.5,
