@@ -1881,6 +1881,8 @@
     "captured_utc": "2026-12-22T20:30:33.737232+00:00",
     "event_id": "401920578",
     "favorite": "home",
+    "final_away": 63,
+    "final_home": 87,
     "home": "UConn Huskies",
     "home_id": "41",
     "home_spread": -15.5,
@@ -1888,7 +1890,8 @@
     "original": "home",
     "projected_away": 71.4,
     "projected_home": 78.3,
-    "tip_utc": "2026-12-23T20:00:00+00:00"
+    "tip_utc": "2026-12-23T20:00:00+00:00",
+    "winner": "home"
   },
   "401920729": {
     "away": "Western Illinois Leathernecks",
