@@ -1779,6 +1779,24 @@
     "tip_utc": "2026-12-20T02:00:00+00:00",
     "total_line": 139.5
   },
+  "401918093": {
+    "away": "Syracuse Orange",
+    "away_id": "183",
+    "baseline_margin": -5.5,
+    "baseline_total": 145.1,
+    "captured_utc": "2026-12-28T00:20:34.844884+00:00",
+    "home": "Florida State Seminoles",
+    "home_id": "52",
+    "home_spread": 1.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": -4.7,
+    "pace_total": 148.8,
+    "power_margin": -2.4,
+    "provider": "DraftKings",
+    "tip_utc": "2026-12-29T23:00:00+00:00",
+    "total_line": 158.5
+  },
   "401918952": {
     "actual_margin": 2,
     "actual_total": 134,
