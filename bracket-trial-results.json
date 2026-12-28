@@ -75,6 +75,22 @@
     "tip_utc": "2026-12-22T00:00:00+00:00",
     "winner": "home"
   },
+  "401906768": {
+    "away": "Samford Bulldogs",
+    "away_id": "2535",
+    "candidate": "home",
+    "captured_utc": "2026-12-28T23:56:24.717874+00:00",
+    "event_id": "401906768",
+    "favorite": "home",
+    "home": "Alabama Crimson Tide",
+    "home_id": "333",
+    "home_spread": -26.5,
+    "odds_source": "DraftKings",
+    "original": "home",
+    "projected_away": 64.9,
+    "projected_home": 82.4,
+    "tip_utc": "2026-12-30T03:00:00+00:00"
+  },
   "401906777": {
     "away": "Florida A&M Rattlers",
     "away_id": "50",
@@ -93,6 +109,22 @@
     "projected_home": 92.5,
     "tip_utc": "2026-12-22T00:00:00+00:00",
     "winner": "home"
+  },
+  "401906778": {
+    "away": "Long Island University Sharks",
+    "away_id": "112358",
+    "candidate": "home",
+    "captured_utc": "2026-12-28T23:56:23.263696+00:00",
+    "event_id": "401906778",
+    "favorite": "home",
+    "home": "Florida Gators",
+    "home_id": "57",
+    "home_spread": -42.5,
+    "odds_source": "DraftKings",
+    "original": "home",
+    "projected_away": 56.1,
+    "projected_home": 89.6,
+    "tip_utc": "2026-12-29T23:00:00+00:00"
   },
   "401906787": {
     "away": "Alabama A&M Bulldogs",
@@ -772,6 +804,22 @@
     "tip_utc": "2026-12-19T22:30:00+00:00",
     "winner": "home"
   },
+  "401909770": {
+    "away": "Denver Pioneers",
+    "away_id": "2172",
+    "candidate": "home",
+    "captured_utc": "2026-12-28T23:56:24.655469+00:00",
+    "event_id": "401909770",
+    "favorite": "home",
+    "home": "Colorado Buffaloes",
+    "home_id": "38",
+    "home_spread": -16.5,
+    "odds_source": "DraftKings",
+    "original": "home",
+    "projected_away": 70.3,
+    "projected_home": 77.8,
+    "tip_utc": "2026-12-30T01:00:00+00:00"
+  },
   "401909779": {
     "away": "North Carolina Central Eagles",
     "away_id": "2428",
@@ -905,6 +953,22 @@
     "tip_utc": "2026-12-22T01:00:00+00:00",
     "winner": "home"
   },
+  "401909806": {
+    "away": "Omaha Mavericks",
+    "away_id": "2437",
+    "candidate": "home",
+    "captured_utc": "2026-12-28T23:56:24.559217+00:00",
+    "event_id": "401909806",
+    "favorite": "home",
+    "home": "Kansas State Wildcats",
+    "home_id": "2306",
+    "home_spread": -18.5,
+    "odds_source": "DraftKings",
+    "original": "home",
+    "projected_away": 67.2,
+    "projected_home": 76.7,
+    "tip_utc": "2026-12-30T01:00:00+00:00"
+  },
   "401911063": {
     "away": "Central Michigan Chippewas",
     "away_id": "2117",
@@ -923,6 +987,22 @@
     "projected_home": 82.1,
     "tip_utc": "2026-12-23T00:00:00+00:00",
     "winner": "home"
+  },
+  "401911344": {
+    "away": "Air Force Falcons",
+    "away_id": "2005",
+    "candidate": "home",
+    "captured_utc": "2026-12-28T23:56:24.717830+00:00",
+    "event_id": "401911344",
+    "favorite": "home",
+    "home": "Utah Utes",
+    "home_id": "254",
+    "home_spread": -12.5,
+    "odds_source": "DraftKings",
+    "original": "home",
+    "projected_away": 73.4,
+    "projected_home": 76.9,
+    "tip_utc": "2026-12-30T03:00:00+00:00"
   },
   "401911353": {
     "away": "Grand Canyon Lopes",
@@ -1168,6 +1248,22 @@
     "tip_utc": "2026-12-20T19:00:00+00:00",
     "winner": "home"
   },
+  "401916312": {
+    "away": "UTSA Roadrunners",
+    "away_id": "2636",
+    "candidate": "home",
+    "captured_utc": "2026-12-28T23:56:24.559179+00:00",
+    "event_id": "401916312",
+    "favorite": "home",
+    "home": "Minnesota Golden Gophers",
+    "home_id": "135",
+    "home_spread": -23.5,
+    "odds_source": "DraftKings",
+    "original": "home",
+    "projected_away": 65.8,
+    "projected_home": 80.2,
+    "tip_utc": "2026-12-30T01:00:00+00:00"
+  },
   "401916322": {
     "away": "Stony Brook Seawolves",
     "away_id": "2619",
@@ -1393,6 +1489,22 @@
     "projected_home": 69.8,
     "tip_utc": "2026-12-29T23:00:00+00:00"
   },
+  "401918094": {
+    "away": "NC State Wolfpack",
+    "away_id": "152",
+    "candidate": "home",
+    "captured_utc": "2026-12-28T23:56:24.223626+00:00",
+    "event_id": "401918094",
+    "favorite": "home",
+    "home": "Miami Hurricanes",
+    "home_id": "2390",
+    "home_spread": -10.5,
+    "odds_source": "DraftKings",
+    "original": "home",
+    "projected_away": 68.7,
+    "projected_home": 79.4,
+    "tip_utc": "2026-12-30T01:00:00+00:00"
+  },
   "401918953": {
     "away": "Long Island University Sharks",
     "away_id": "112358",
@@ -1507,6 +1619,22 @@
     "tip_utc": "2026-12-20T18:00:00+00:00",
     "winner": "home"
   },
+  "401919046": {
+    "away": "Houston Christian Huskies",
+    "away_id": "2277",
+    "candidate": "home",
+    "captured_utc": "2026-12-28T23:56:23.263613+00:00",
+    "event_id": "401919046",
+    "favorite": "home",
+    "home": "Oklahoma State Cowboys",
+    "home_id": "197",
+    "home_spread": -23.5,
+    "odds_source": "DraftKings",
+    "original": "home",
+    "projected_away": 66.5,
+    "projected_home": 81.0,
+    "tip_utc": "2026-12-29T19:00:00+00:00"
+  },
   "401919053": {
     "away": "Holy Cross Crusaders",
     "away_id": "107",
@@ -1544,6 +1672,22 @@
     "projected_home": 79.5,
     "tip_utc": "2026-12-23T01:00:00+00:00",
     "winner": "home"
+  },
+  "401919055": {
+    "away": "Oral Roberts Golden Eagles",
+    "away_id": "198",
+    "candidate": "home",
+    "captured_utc": "2026-12-28T23:56:24.559116+00:00",
+    "event_id": "401919055",
+    "favorite": "home",
+    "home": "TCU Horned Frogs",
+    "home_id": "2628",
+    "home_spread": -23.5,
+    "odds_source": "DraftKings",
+    "original": "home",
+    "projected_away": 67.5,
+    "projected_home": 82.0,
+    "tip_utc": "2026-12-30T01:00:00+00:00"
   },
   "401919742": {
     "away": "Chicago State Cougars",
@@ -2210,6 +2354,22 @@
     "tip_utc": "2026-12-18T00:00:00+00:00",
     "winner": "home"
   },
+  "401920958": {
+    "away": "Southern Illinois Salukis",
+    "away_id": "79",
+    "candidate": "home",
+    "captured_utc": "2026-12-28T23:56:24.717668+00:00",
+    "event_id": "401920958",
+    "favorite": "home",
+    "home": "Arizona State Sun Devils",
+    "home_id": "9",
+    "home_spread": -16.5,
+    "odds_source": "DraftKings",
+    "original": "home",
+    "projected_away": 68.0,
+    "projected_home": 75.5,
+    "tip_utc": "2026-12-30T02:00:00+00:00"
+  },
   "401921041": {
     "away": "Jackson State Tigers",
     "away_id": "2296",
@@ -2260,6 +2420,22 @@
     "projected_away": 54.8,
     "projected_home": 82.2,
     "tip_utc": "2026-12-29T00:30:00+00:00"
+  },
+  "401921190": {
+    "away": "Pennsylvania Quakers",
+    "away_id": "219",
+    "candidate": "home",
+    "captured_utc": "2026-12-28T23:56:24.031214+00:00",
+    "event_id": "401921190",
+    "favorite": "home",
+    "home": "Michigan State Spartans",
+    "home_id": "127",
+    "home_spread": -23.5,
+    "odds_source": "DraftKings",
+    "original": "home",
+    "projected_away": 64.5,
+    "projected_home": 79.0,
+    "tip_utc": "2026-12-30T01:00:00+00:00"
   },
   "401921675": {
     "away": "Gonzaga Bulldogs",
@@ -2470,6 +2646,22 @@
     "tip_utc": "2026-12-23T00:00:00+00:00",
     "winner": "home"
   },
+  "401921752": {
+    "away": "Bethune-Cookman Wildcats",
+    "away_id": "2065",
+    "candidate": "home",
+    "captured_utc": "2026-12-28T23:56:23.263671+00:00",
+    "event_id": "401921752",
+    "favorite": "home",
+    "home": "Cincinnati Bearcats",
+    "home_id": "2132",
+    "home_spread": -24.5,
+    "odds_source": "DraftKings",
+    "original": "home",
+    "projected_away": 62.1,
+    "projected_home": 77.6,
+    "tip_utc": "2026-12-29T22:00:00+00:00"
+  },
   "401921758": {
     "away": "Florida International Panthers",
     "away_id": "2229",
@@ -2638,6 +2830,22 @@
     "tip_utc": "2026-12-22T21:00:00+00:00",
     "winner": "home"
   },
+  "401921824": {
+    "away": "South Carolina State Bulldogs",
+    "away_id": "2569",
+    "candidate": "home",
+    "captured_utc": "2026-12-28T23:56:23.342776+00:00",
+    "event_id": "401921824",
+    "favorite": "home",
+    "home": "South Carolina Gamecocks",
+    "home_id": "2579",
+    "home_spread": -24.5,
+    "odds_source": "DraftKings",
+    "original": "home",
+    "projected_away": 64.4,
+    "projected_home": 79.9,
+    "tip_utc": "2026-12-29T23:00:00+00:00"
+  },
   "401921828": {
     "away": "Southern Indiana Screaming Eagles",
     "away_id": "88",
@@ -2789,6 +2997,22 @@
     "projected_home": 85.0,
     "tip_utc": "2026-12-22T21:00:00+00:00",
     "winner": "home"
+  },
+  "401926140": {
+    "away": "San Diego State Aztecs",
+    "away_id": "21",
+    "candidate": "home",
+    "captured_utc": "2026-12-28T23:56:24.717732+00:00",
+    "event_id": "401926140",
+    "favorite": "home",
+    "home": "UCLA Bruins",
+    "home_id": "26",
+    "home_spread": -9.5,
+    "odds_source": "DraftKings",
+    "original": "home",
+    "projected_away": 66.7,
+    "projected_home": 76.7,
+    "tip_utc": "2026-12-30T03:00:00+00:00"
   },
   "401926775": {
     "away": "Western Michigan Broncos",
