@@ -97,6 +97,8 @@
     "total_line": 155.5
   },
   "401906768": {
+    "actual_margin": 18,
+    "actual_total": 146,
     "away": "Samford Bulldogs",
     "away_id": "2535",
     "baseline_margin": 17.5,
@@ -135,6 +137,8 @@
     "total_line": 147.5
   },
   "401906778": {
+    "actual_margin": 29,
+    "actual_total": 125,
     "away": "Long Island University Sharks",
     "away_id": "112358",
     "baseline_margin": 33.5,
@@ -213,6 +217,8 @@
     "total_line": 152.5
   },
   "401906790": {
+    "actual_margin": 45,
+    "actual_total": 167,
     "away": "North Florida Ospreys",
     "away_id": "2454",
     "baseline_margin": 16.5,
@@ -385,6 +391,8 @@
     "total_line": 131.5
   },
   "401906859": {
+    "actual_margin": 18,
+    "actual_total": 142,
     "away": "Norfolk State Spartans",
     "away_id": "2450",
     "baseline_margin": 21.5,
@@ -460,6 +468,8 @@
     "total_line": 149.5
   },
   "401906875": {
+    "actual_margin": 31,
+    "actual_total": 163,
     "away": "East Texas A&M Lions",
     "away_id": "2837",
     "baseline_margin": 27.5,
@@ -1060,6 +1070,8 @@
     "total_line": 146.5
   },
   "401909758": {
+    "actual_margin": 63,
+    "actual_total": 161,
     "away": "Mississippi Valley State Delta Devils",
     "away_id": "2400",
     "baseline_margin": 27.5,
@@ -1135,6 +1147,8 @@
     "total_line": 139.5
   },
   "401909770": {
+    "actual_margin": 7,
+    "actual_total": 139,
     "away": "Denver Pioneers",
     "away_id": "2172",
     "baseline_margin": 7.5,
@@ -1213,6 +1227,8 @@
     "total_line": 137.5
   },
   "401909782": {
+    "actual_margin": 56,
+    "actual_total": 138,
     "away": "New Hampshire Wildcats",
     "away_id": "160",
     "baseline_margin": 27.5,
@@ -1288,6 +1304,8 @@
     "total_line": 154.5
   },
   "401909795": {
+    "actual_margin": 35,
+    "actual_total": 151,
     "away": "LSU New Orleans Privateers",
     "away_id": "2443",
     "baseline_margin": 28.5,
@@ -1346,6 +1364,8 @@
     "total_line": 154.5
   },
   "401909806": {
+    "actual_margin": 17,
+    "actual_total": 135,
     "away": "Omaha Mavericks",
     "away_id": "2437",
     "baseline_margin": 9.5,
@@ -1384,6 +1404,8 @@
     "total_line": 155.5
   },
   "401911344": {
+    "actual_margin": -3,
+    "actual_total": 193,
     "away": "Air Force Falcons",
     "away_id": "2005",
     "baseline_margin": 3.5,
@@ -1622,6 +1644,8 @@
     "total_line": 142.5
   },
   "401916302": {
+    "actual_margin": 17,
+    "actual_total": 123,
     "away": "Radford Highlanders",
     "away_id": "2515",
     "baseline_margin": 12.5,
@@ -1697,6 +1721,8 @@
     "total_line": 152.5
   },
   "401916312": {
+    "actual_margin": 35,
+    "actual_total": 147,
     "away": "UTSA Roadrunners",
     "away_id": "2636",
     "baseline_margin": 14.4,
@@ -2020,6 +2046,8 @@
     "total_line": 139.5
   },
   "401918093": {
+    "actual_margin": 14,
+    "actual_total": 120,
     "away": "Syracuse Orange",
     "away_id": "183",
     "baseline_margin": -5.5,
@@ -2038,6 +2066,8 @@
     "total_line": 158.5
   },
   "401918094": {
+    "actual_margin": 10,
+    "actual_total": 160,
     "away": "NC State Wolfpack",
     "away_id": "152",
     "baseline_margin": 10.7,
@@ -2307,6 +2337,8 @@
     "total_line": 148.5
   },
   "401919055": {
+    "actual_margin": 11,
+    "actual_total": 145,
     "away": "Oral Roberts Golden Eagles",
     "away_id": "198",
     "baseline_margin": 14.5,
@@ -2345,6 +2377,8 @@
     "total_line": 142.5
   },
   "401919743": {
+    "actual_margin": 21,
+    "actual_total": 145,
     "away": "Chicago State Cougars",
     "away_id": "2130",
     "baseline_margin": 6.5,
@@ -2870,6 +2904,42 @@
     "tip_utc": "2026-12-30T23:00:00+00:00",
     "total_line": 153.5
   },
+  "401920582": {
+    "away": "Marquette Golden Eagles",
+    "away_id": "269",
+    "baseline_margin": 1.3,
+    "baseline_total": 144.5,
+    "captured_utc": "2026-12-30T20:56:27.989365+00:00",
+    "home": "Creighton Bluejays",
+    "home_id": "156",
+    "home_spread": -1.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": 1.7,
+    "pace_total": 143.2,
+    "power_margin": 0.5,
+    "provider": "DraftKings",
+    "tip_utc": "2026-12-31T22:00:00+00:00",
+    "total_line": 147.5
+  },
+  "401920583": {
+    "away": "UConn Huskies",
+    "away_id": "41",
+    "baseline_margin": 0.0,
+    "baseline_total": 143.6,
+    "captured_utc": "2026-12-30T20:56:27.989652+00:00",
+    "home": "Butler Bulldogs",
+    "home_id": "2086",
+    "home_spread": 8.5,
+    "neutral": false,
+    "neutral_margin": null,
+    "opponent_margin": -0.2,
+    "pace_total": 147.5,
+    "power_margin": -6.4,
+    "provider": "DraftKings",
+    "tip_utc": "2027-01-01T00:00:00+00:00",
+    "total_line": 147.5
+  },
   "401920729": {
     "actual_margin": 27,
     "actual_total": 125,
@@ -3008,6 +3078,8 @@
     "total_line": 143.5
   },
   "401920805": {
+    "actual_margin": 53,
+    "actual_total": 165,
     "away": "Morgan State Bears",
     "away_id": "2415",
     "baseline_margin": 31.5,
@@ -3066,6 +3138,8 @@
     "total_line": 179.5
   },
   "401920815": {
+    "actual_margin": 50,
+    "actual_total": 190,
     "away": "Prairie View A&M Panthers",
     "away_id": "2504",
     "baseline_margin": 27.5,
@@ -3219,6 +3293,8 @@
     "total_line": 145.5
   },
   "401920958": {
+    "actual_margin": 21,
+    "actual_total": 163,
     "away": "Southern Illinois Salukis",
     "away_id": "79",
     "baseline_margin": 7.5,
@@ -3297,6 +3373,8 @@
     "total_line": 135.5
   },
   "401921190": {
+    "actual_margin": 45,
+    "actual_total": 175,
     "away": "Pennsylvania Quakers",
     "away_id": "219",
     "baseline_margin": 14.5,
@@ -3552,6 +3630,8 @@
     "total_line": 133.5
   },
   "401921752": {
+    "actual_margin": 35,
+    "actual_total": 153,
     "away": "Bethune-Cookman Wildcats",
     "away_id": "2065",
     "baseline_margin": 15.5,
@@ -3750,6 +3830,8 @@
     "total_line": 137.5
   },
   "401921824": {
+    "actual_margin": 36,
+    "actual_total": 162,
     "away": "South Carolina State Bulldogs",
     "away_id": "2569",
     "baseline_margin": 15.5,
@@ -3808,6 +3890,8 @@
     "total_line": 155.5
   },
   "401921830": {
+    "actual_margin": 35,
+    "actual_total": 177,
     "away": "Alcorn State Braves",
     "away_id": "2016",
     "baseline_margin": 39.5,
@@ -3953,6 +4037,8 @@
     "total_line": 146.5
   },
   "401925111": {
+    "actual_margin": 17,
+    "actual_total": 151,
     "away": "UT Rio Grande Valley Vaqueros",
     "away_id": "292",
     "baseline_margin": 14.5,
@@ -4048,6 +4134,8 @@
     "total_line": 135.5
   },
   "401926137": {
+    "actual_margin": 53,
+    "actual_total": 155,
     "away": "Delaware State Hornets",
     "away_id": "2169",
     "baseline_margin": 19.5,
@@ -4086,6 +4174,8 @@
     "total_line": 152.5
   },
   "401926140": {
+    "actual_margin": 1,
+    "actual_total": 169,
     "away": "San Diego State Aztecs",
     "away_id": "21",
     "baseline_margin": 10.0,
@@ -4124,6 +4214,8 @@
     "total_line": 148.5
   },
   "401928839": {
+    "actual_margin": 19,
+    "actual_total": 137,
     "away": "Fairleigh Dickinson Knights",
     "away_id": "161",
     "baseline_margin": 19.5,
