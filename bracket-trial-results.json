@@ -1678,6 +1678,8 @@
     "captured_utc": "2026-12-29T21:28:49.789023+00:00",
     "event_id": "401918096",
     "favorite": "home",
+    "final_away": 62,
+    "final_home": 79,
     "home": "North Carolina Tar Heels",
     "home_id": "153",
     "home_spread": -5.5,
@@ -1685,7 +1687,8 @@
     "original": "away",
     "projected_away": 74.0,
     "projected_home": 72.4,
-    "tip_utc": "2026-12-30T21:00:00+00:00"
+    "tip_utc": "2026-12-30T21:00:00+00:00",
+    "winner": "home"
   },
   "401918098": {
     "away": "Duke Blue Devils",
@@ -1694,6 +1697,8 @@
     "captured_utc": "2026-12-29T21:28:49.789251+00:00",
     "event_id": "401918098",
     "favorite": "away",
+    "final_away": 80,
+    "final_home": 60,
     "home": "Georgia Tech Yellow Jackets",
     "home_id": "59",
     "home_spread": 20.5,
@@ -1701,7 +1706,8 @@
     "original": "away",
     "projected_away": 78.1,
     "projected_home": 66.6,
-    "tip_utc": "2026-12-31T00:30:00+00:00"
+    "tip_utc": "2026-12-31T00:30:00+00:00",
+    "winner": "away"
   },
   "401918099": {
     "away": "Louisville Cardinals",
@@ -1710,6 +1716,8 @@
     "captured_utc": "2026-12-29T21:28:49.876132+00:00",
     "event_id": "401918099",
     "favorite": "away",
+    "final_away": 84,
+    "final_home": 80,
     "home": "Virginia Tech Hokies",
     "home_id": "259",
     "home_spread": 1.5,
@@ -1717,7 +1725,8 @@
     "original": "home",
     "projected_away": 68.4,
     "projected_home": 71.7,
-    "tip_utc": "2026-12-31T01:00:00+00:00"
+    "tip_utc": "2026-12-31T01:00:00+00:00",
+    "winner": "away"
   },
   "401918953": {
     "away": "Long Island University Sharks",
@@ -2353,6 +2362,8 @@
     "captured_utc": "2026-12-29T21:28:49.876078+00:00",
     "event_id": "401920579",
     "favorite": "away",
+    "final_away": 83,
+    "final_home": 85,
     "home": "Georgetown Hoyas",
     "home_id": "46",
     "home_spread": 2.5,
@@ -2360,7 +2371,8 @@
     "original": "home",
     "projected_away": 70.4,
     "projected_home": 73.3,
-    "tip_utc": "2026-12-31T01:00:00+00:00"
+    "tip_utc": "2026-12-31T01:00:00+00:00",
+    "winner": "home"
   },
   "401920580": {
     "away": "Seton Hall Pirates",
@@ -2369,6 +2381,8 @@
     "captured_utc": "2026-12-29T21:28:49.788987+00:00",
     "event_id": "401920580",
     "favorite": "home",
+    "final_away": 64,
+    "final_home": 73,
     "home": "DePaul Blue Demons",
     "home_id": "305",
     "home_spread": -4.5,
@@ -2376,7 +2390,8 @@
     "original": "home",
     "projected_away": 69.3,
     "projected_home": 72.1,
-    "tip_utc": "2026-12-30T21:00:00+00:00"
+    "tip_utc": "2026-12-30T21:00:00+00:00",
+    "winner": "home"
   },
   "401920581": {
     "away": "St. John's Red Storm",
@@ -2385,6 +2400,8 @@
     "captured_utc": "2026-12-29T21:28:49.789065+00:00",
     "event_id": "401920581",
     "favorite": "away",
+    "final_away": 58,
+    "final_home": 79,
     "home": "Providence Friars",
     "home_id": "2507",
     "home_spread": 3.5,
@@ -2392,7 +2409,8 @@
     "original": "away",
     "projected_away": 73.8,
     "projected_home": 68.8,
-    "tip_utc": "2026-12-30T23:00:00+00:00"
+    "tip_utc": "2026-12-30T23:00:00+00:00",
+    "winner": "home"
   },
   "401920582": {
     "away": "Marquette Golden Eagles",
@@ -2409,6 +2427,22 @@
     "projected_away": 71.6,
     "projected_home": 72.9,
     "tip_utc": "2026-12-31T22:00:00+00:00"
+  },
+  "401920583": {
+    "away": "UConn Huskies",
+    "away_id": "41",
+    "candidate": "away",
+    "captured_utc": "2026-12-31T21:00:05.021351+00:00",
+    "event_id": "401920583",
+    "favorite": "away",
+    "home": "Butler Bulldogs",
+    "home_id": "2086",
+    "home_spread": 8.5,
+    "odds_source": "Draft Kings",
+    "original": "away",
+    "projected_away": 72.9,
+    "projected_home": 71.3,
+    "tip_utc": "2027-01-01T00:00:00+00:00"
   },
   "401920729": {
     "away": "Western Illinois Leathernecks",
@@ -2683,6 +2717,8 @@
     "captured_utc": "2026-12-30T20:51:56.203142+00:00",
     "event_id": "401920899",
     "favorite": "home",
+    "final_away": 61,
+    "final_home": 69,
     "home": "Wisconsin Badgers",
     "home_id": "275",
     "home_spread": -10.5,
@@ -2690,7 +2726,8 @@
     "original": "home",
     "projected_away": 70.2,
     "projected_home": 74.9,
-    "tip_utc": "2026-12-31T01:00:00+00:00"
+    "tip_utc": "2026-12-31T01:00:00+00:00",
+    "winner": "home"
   },
   "401920927": {
     "away": "Mount St. Mary's Mountaineers",
@@ -3307,6 +3344,8 @@
     "captured_utc": "2026-12-29T21:28:49.788926+00:00",
     "event_id": "401921891",
     "favorite": "home",
+    "final_away": 76,
+    "final_home": 94,
     "home": "Ohio State Buckeyes",
     "home_id": "194",
     "home_spread": -9.5,
@@ -3314,7 +3353,8 @@
     "original": "home",
     "projected_away": 73.7,
     "projected_home": 75.8,
-    "tip_utc": "2026-12-30T21:00:00+00:00"
+    "tip_utc": "2026-12-30T21:00:00+00:00",
+    "winner": "home"
   },
   "401921892": {
     "away": "USC Trojans",
@@ -3323,6 +3363,8 @@
     "captured_utc": "2026-12-29T21:28:49.789099+00:00",
     "event_id": "401921892",
     "favorite": "home",
+    "final_away": 76,
+    "final_home": 81,
     "home": "Purdue Boilermakers",
     "home_id": "2509",
     "home_spread": -2.5,
@@ -3330,7 +3372,8 @@
     "original": "away",
     "projected_away": 75.2,
     "projected_home": 71.4,
-    "tip_utc": "2026-12-30T23:00:00+00:00"
+    "tip_utc": "2026-12-30T23:00:00+00:00",
+    "winner": "home"
   },
   "401924862": {
     "away": "Quinnipiac Bobcats",
