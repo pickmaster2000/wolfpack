@@ -1,7 +1,7 @@
 {
   "capture_end_utc": "2027-01-11T00:00:00+00:00",
   "captured_games": 219,
-  "graded_games": 208,
+  "graded_games": 217,
   "neutral": {
     "baseline_mean_absolute_error": 8.46,
     "candidate_mean_absolute_error": 8.7,
@@ -27,103 +27,103 @@
     }
   },
   "neutral_games_captured": 36,
-  "new_games": 2,
+  "new_games": 0,
   "opponent": {
-    "baseline_mean_absolute_error": 11.28,
-    "candidate_mean_absolute_error": 11.25,
+    "baseline_mean_absolute_error": 11.25,
+    "candidate_mean_absolute_error": 11.22,
     "captured": 219,
-    "graded": 208,
+    "graded": 217,
     "spread": {
-      "baseline_hits": 103,
+      "baseline_hits": 106,
       "baseline_no_pick": 0,
       "candidate_disagreement_hits": 2,
-      "candidate_hits": 105,
+      "candidate_hits": 108,
       "candidate_no_pick": 2,
-      "comparable": 206,
+      "comparable": 215,
       "disagreements": 2
     },
     "winner": {
-      "baseline_hits": 191,
+      "baseline_hits": 196,
       "baseline_no_pick": 0,
       "candidate_disagreement_hits": 0,
-      "candidate_hits": 191,
+      "candidate_hits": 196,
       "candidate_no_pick": 0,
-      "comparable": 208,
+      "comparable": 217,
       "disagreements": 0
     }
   },
   "pace": {
-    "baseline_mean_absolute_error": 14.66,
-    "candidate_mean_absolute_error": 13.67,
+    "baseline_mean_absolute_error": 14.57,
+    "candidate_mean_absolute_error": 13.59,
     "captured": 210,
-    "graded": 199,
+    "graded": 208,
     "total": {
-      "baseline_hits": 105,
+      "baseline_hits": 111,
       "baseline_no_pick": 1,
       "candidate_disagreement_hits": 17,
-      "candidate_hits": 109,
+      "candidate_hits": 114,
       "candidate_no_pick": 2,
-      "comparable": 196,
-      "disagreements": 30
+      "comparable": 205,
+      "disagreements": 31
     }
   },
   "power": {
-    "baseline_mean_absolute_error": 11.6,
-    "candidate_mean_absolute_error": 10.11,
+    "baseline_mean_absolute_error": 11.55,
+    "candidate_mean_absolute_error": 9.98,
     "captured": 191,
-    "graded": 180,
+    "graded": 189,
     "spread": {
-      "baseline_hits": 90,
+      "baseline_hits": 93,
       "baseline_no_pick": 0,
-      "candidate_disagreement_hits": 3,
-      "candidate_hits": 90,
+      "candidate_disagreement_hits": 4,
+      "candidate_hits": 94,
       "candidate_no_pick": 1,
-      "comparable": 179,
-      "disagreements": 6
+      "comparable": 188,
+      "disagreements": 7
     },
     "winner": {
-      "baseline_hits": 166,
+      "baseline_hits": 171,
       "baseline_no_pick": 0,
-      "candidate_disagreement_hits": 3,
-      "candidate_hits": 165,
+      "candidate_disagreement_hits": 5,
+      "candidate_hits": 171,
       "candidate_no_pick": 0,
-      "comparable": 180,
-      "disagreements": 7
+      "comparable": 189,
+      "disagreements": 10
     }
   },
   "power_vs_market": {
-    "blend_vs_market_disagreements": 0,
-    "margin_games_all_three": 180,
+    "blend_vs_market_disagreements": 1,
+    "margin_games_all_three": 189,
     "scores": {
       "market_only": {
-        "mean_absolute_margin_error": 9.68,
-        "winner_hits": 165
+        "mean_absolute_margin_error": 9.54,
+        "winner_hits": 172
       },
       "original": {
-        "mean_absolute_margin_error": 11.6,
-        "winner_hits": 166
+        "mean_absolute_margin_error": 11.55,
+        "winner_hits": 171
       },
       "power_market_blend": {
-        "mean_absolute_margin_error": 10.11,
-        "winner_hits": 165
+        "mean_absolute_margin_error": 9.98,
+        "winner_hits": 171
       }
     },
-    "winner_games_all_three": 180
+    "winner_games_all_three": 189
   },
   "source_error_count": 0,
   "source_errors": [],
   "totals_paper_filter": {
     "original_unders_at_least_two_points": {
-      "losses": 54,
+      "losses": 57,
       "pushes": 0,
-      "wins": 65
+      "wins": 69
     },
     "unfiltered": {
-      "losses": 95,
+      "losses": 98,
       "pushes": 0,
-      "wins": 112
+      "wins": 118
     }
   },
-  "updated_utc": "2026-12-30T20:56:27.989666+00:00",
+  "updated_utc": "2026-12-31T21:06:15.510803+00:00",
   "version": "isolated-model-lab-v1"
 }

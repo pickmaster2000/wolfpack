@@ -2086,6 +2086,8 @@
     "total_line": 153.5
   },
   "401918096": {
+    "actual_margin": 17,
+    "actual_total": 141,
     "away": "California Golden Bears",
     "away_id": "25",
     "baseline_margin": -1.6,
@@ -2104,6 +2106,8 @@
     "total_line": 153.5
   },
   "401918098": {
+    "actual_margin": -20,
+    "actual_total": 140,
     "away": "Duke Blue Devils",
     "away_id": "150",
     "baseline_margin": -11.5,
@@ -2122,6 +2126,8 @@
     "total_line": 155.5
   },
   "401918099": {
+    "actual_margin": -4,
+    "actual_total": 164,
     "away": "Louisville Cardinals",
     "away_id": "97",
     "baseline_margin": 3.3,
@@ -2851,6 +2857,8 @@
     "total_line": 151.5
   },
   "401920579": {
+    "actual_margin": 2,
+    "actual_total": 168,
     "away": "Xavier Musketeers",
     "away_id": "2752",
     "baseline_margin": 2.9,
@@ -2869,6 +2877,8 @@
     "total_line": 158.5
   },
   "401920580": {
+    "actual_margin": 9,
+    "actual_total": 137,
     "away": "Seton Hall Pirates",
     "away_id": "2550",
     "baseline_margin": 2.8,
@@ -2887,6 +2897,8 @@
     "total_line": 130.5
   },
   "401920581": {
+    "actual_margin": 21,
+    "actual_total": 137,
     "away": "St. John's Red Storm",
     "away_id": "2599",
     "baseline_margin": -5.0,
@@ -3255,6 +3267,8 @@
     "total_line": 142.5
   },
   "401920899": {
+    "actual_margin": 8,
+    "actual_total": 130,
     "away": "Colorado State Rams",
     "away_id": "36",
     "baseline_margin": 4.7,
@@ -3964,6 +3978,8 @@
     "total_line": 145.5
   },
   "401921891": {
+    "actual_margin": 18,
+    "actual_total": 170,
     "away": "Oregon Ducks",
     "away_id": "2483",
     "baseline_margin": 2.1,
@@ -3982,6 +3998,8 @@
     "total_line": 158.5
   },
   "401921892": {
+    "actual_margin": 5,
+    "actual_total": 157,
     "away": "USC Trojans",
     "away_id": "30",
     "baseline_margin": -3.8,
